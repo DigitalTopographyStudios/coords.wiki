@@ -1,3 +1,6 @@
+TODO:
+* Add a sidebar with organized pages
+
 Investigate other platforms for **coords**:
 * [TiddlyWiki](http://tiddlywiki.com/)
 * [Collect.io](http://getcollect.io/)
