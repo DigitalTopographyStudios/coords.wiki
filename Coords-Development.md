@@ -7,7 +7,7 @@ Investigate other platforms for **coords**:
 * [Wallabag](https://www.wallabag.org)
 * [UnMark](https://github.com/cdevroe/unmark)
 * [GitBook](https://www.gitbook.com/)
-* Wikis
+* Wikis - [WikiMatrix](http://www.wikimatrix.org/)
     * [Gollum](https://github.com/gollum/gollum)
     * [StackEdit](https://stackedit.io)
     * [Jingo](https://github.com/claudioc/jingo)
