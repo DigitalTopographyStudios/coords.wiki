@@ -1,0 +1,11 @@
+Investigate other platforms for **coords**:
+* [TiddlyWiki](http://tiddlywiki.com/)
+* [Collect.io](http://getcollect.io/)
+* [Wallabag](https://www.wallabag.org)
+* [UnMark](https://github.com/cdevroe/unmark)
+* [GitBook](https://www.gitbook.com/)
+* Wikis
+    * [Gollum](https://github.com/gollum/gollum)
+    * [StackEdit](https://stackedit.io)
+    * [Jingo](https://github.com/claudioc/jingo)
+    * [Wiki.Js](https://wiki.js.org/)
