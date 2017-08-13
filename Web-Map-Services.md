@@ -1,0 +1,1 @@
+* [Maps4News](https://maps4news.com) - "The perfect mapping tool for journalists and editors"
