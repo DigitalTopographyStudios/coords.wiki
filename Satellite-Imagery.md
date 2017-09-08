@@ -7,5 +7,6 @@
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
 
 
-### Journalism
+### Journalism & Activism
+* [SkyTruth](https://www.skytruth.org/)
 * [The Space Journalism Handbook](http://spacejournalismhandbook.com/)
