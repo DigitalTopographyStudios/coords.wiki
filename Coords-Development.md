@@ -2,6 +2,7 @@ TODO:
 * Add a sidebar with organized pages
 
 Investigate other platforms for **coords**:
+* [getAwesomeness](https://github.com/panzhangwang/getAwesomeness)
 * [TiddlyWiki](http://tiddlywiki.com/)
 * [Collect.io](http://getcollect.io/)
 * [Wallabag](https://www.wallabag.org)
