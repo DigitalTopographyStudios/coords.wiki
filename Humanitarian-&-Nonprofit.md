@@ -6,3 +6,6 @@
 ### Groups
 * [Digital Humanitarian Network](http://digitalhumanitarians.com/)
 * [Digital Humanitarians](http://www.digital-humanitarians.com/)
+
+### Projects
+* [DiSARM](http://www.disarm.io/) - Data-driven decision making platform for malaria elimination
