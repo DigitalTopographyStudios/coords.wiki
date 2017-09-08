@@ -7,3 +7,4 @@
 ### 2017
 * San Francisco
   * [TechRaking 20: News from Space](https://www.eventbrite.com/e/techraking-20-news-from-space-tickets-36121343912) - Using Satellite Images for Journalism
+  * [Google Geo for Good User Summit](https://sites.google.com/earthoutreach.org/geoforgood2017/)
