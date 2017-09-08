@@ -1,1 +1,5 @@
-[Esri GIS Dictionary](http://support.esri.com/en/other-resources/gis-dictionary/) - Look up terms related to GIS operations, cartography, and [Esri](http://www.esri.com/) technology.
+## Wiki
+* [Wiki.GIS.com - The GIS Encyclopedia](http://wiki.gis.com)
+
+## Other
+* [Esri GIS Dictionary](http://support.esri.com/en/other-resources/gis-dictionary/) - Look up terms related to GIS operations, cartography, and [Esri](http://www.esri.com/) technology.
