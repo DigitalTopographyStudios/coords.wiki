@@ -7,6 +7,9 @@
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
 
 
-### Journalism & Activism
+## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
 * [The Space Journalism Handbook](http://spacejournalismhandbook.com/)
+
+## Image Processing
+* [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
