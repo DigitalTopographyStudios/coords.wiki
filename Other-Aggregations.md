@@ -6,3 +6,4 @@
 * General Aggregations
   * [Awesome GIS](https://amreldib.github.io/awesome-gis/)
      * [Awesome GIS github](https://github.com/AmrEldib/awesome-gis)
+  * [GIS Lounge](https://www.gislounge.com/open-source-gis-applications/amp/) - Open Source GIS and Freeware GIS Applications
