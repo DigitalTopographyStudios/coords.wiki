@@ -10,3 +10,4 @@
 ## Tools
 * [GIS Lounge](https://www.gislounge.com/open-source-gis-applications/amp/) - Open Source GIS and Freeware GIS Applications
 * [FIU - Open Source Geo tools](http://libguides.fiu.edu/geotools/tools) - Florida International University list of open source geo tools and applications
+* [Javascript for Geospatial and Advanced Maps](https://codepen.io/stevepepple/post/javascript-geospatial-examples)
