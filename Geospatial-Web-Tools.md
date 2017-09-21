@@ -2,4 +2,6 @@
 * [MapShaper](mapshaper.org)
 * [DropChop.io](http://dropchop.io/)
 
+* [Terria.io / Terria.js](http://terria.io/) - An open-source framework for web-based geospatial catalog explorers
+
 * [Google Earth Engine](https://earthengine.google.com/)
