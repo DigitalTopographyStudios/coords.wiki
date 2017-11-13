@@ -2,3 +2,9 @@
 * [GeoHackWeek](https://geohackweek.github.io) - Workshop On Geospatial Data Science from University of Washington eScience Institute
     [GeoHackWeek Github](https://github.com/geohackweek)
 * [OSGeo Educational Content Inventory](http://www.osgeo.org/educational_content)
+
+## Tutorials
+
+### Python 
+* [Plotting polygon Shapefiles on a Matplotlib Basemap with GeoPandas, Shapely and Descartes](https://borealperspectives.wordpress.com/2016/03/07/plotting-polygon-shapefiles-on-a-matplotlib-basemap-with-geopandas-shapely-and-descartes/) - From [Boreal Perspectives](https://borealperspectives.wordpress.com/)
+* [Creating Web Maps in Python with GeoPandas and Folium](http://andrewgaidus.com/leaflet_webmaps_python/) - From [Andrew Gaidus](http://andrewgaidus.com/)
