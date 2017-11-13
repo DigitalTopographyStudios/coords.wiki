@@ -13,3 +13,7 @@
 
 ## Image Processing
 * [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
+
+## Misc
+* [TermTrack](https://github.com/trehn/termtrack) - Track orbiting objects (such as the International Space Station) in your terminal!
+    * [CelesTrak - Master TLE Index](http://www.celestrak.com/NORAD/elements/master.asp) - List of two-line element sets (TLE) of orbital elements for Earth-orbiting objects
