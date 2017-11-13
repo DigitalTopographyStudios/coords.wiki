@@ -6,6 +6,18 @@
 ## Libraries & Tools
 * [GeoPandas](http://geopandas.org/) - GeoPandas is an open source project to make working with geospatial data in python easier. 
 
+* [GeoRasters](https://github.com/ozak/georasters) - The GeoRasters package is a python module that provides a fast and flexible tool to work with GIS raster files.
+* [Rasterio](https://github.com/mapbox/rasterio) - Rasterio reads and writes geospatial raster datasets
+
+* [Fiona](http://toblerity.org/fiona/) - Fiona is OGR’s neat, nimble, no-nonsense API for Python programmers.
+    * [Fiona Github](https://github.com/Toblerity/Fiona)
+* [Shapely](https://shapely.readthedocs.io) - Manipulation and analysis of geometric objects 
+    * [Shapely Github](https://github.com/Toblerity/Shapely)
+* [Rtree](http://toblerity.org/rtree/) - Rtree is a ctypes Python wrapper of libspatialindex that provides a number of advanced spatial indexing features for the spatially curious Python user.
+
+* [pyproj](https://github.com/jswhit/pyproj) - python interface to [PROJ4](http://proj4.org/) library for cartographic transformations
+   * [pyproj Github](https://github.com/jswhit/pyproj)
+
 * [Folium](https://python-visualization.github.io/folium/) - Leaflet.js maps for Python
     * [Folium Github](https://github.com/python-visualization/folium) 
 
