@@ -15,7 +15,7 @@
 * [Modest Maps](http://modestmaps.com/)
 * [Polymaps](http://polymaps.org/) - Polymaps is a free JavaScript library for making dynamic, interactive maps in modern web browsers.
 
-
+* [mapscii](https://github.com/rastapasta/mapscii) - Vector powered ascii web Maps in your terminal
 
 * [KothicJS](https://github.com/kothic/kothic-js)
 
