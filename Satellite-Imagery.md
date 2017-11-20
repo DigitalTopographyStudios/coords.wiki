@@ -13,6 +13,8 @@
 
 ## Image Processing
 * [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
+* [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
+
 
 ## Misc
 * [TermTrack](https://github.com/trehn/termtrack) - Track orbiting objects (such as the International Space Station) in your terminal!
