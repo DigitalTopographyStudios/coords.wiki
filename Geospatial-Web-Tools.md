@@ -4,7 +4,7 @@
 
 * [DropChop.io](http://dropchop.io/)
 * [Geocontext Profiler](http://www.geocontext.org/publ/2010/04/profiler/en/) - Create topographic profiles
-
+* [ColorBrewer2](http://colorbrewer2.org/) - color advice for cartography
 
 * [Terria.io / Terria.js](http://terria.io/) - An open-source framework for web-based geospatial catalog explorers
 
