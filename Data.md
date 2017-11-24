@@ -1,6 +1,3 @@
-# Data
-
-
 ## Data Sources
 
 * [Open Data Inception](https://opendatainception.io/) - 2600+ Open Data Portals Around the World
