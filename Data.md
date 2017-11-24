@@ -2,6 +2,10 @@
 
 
 ## Data Sources
+
+* [Open Data Inception](https://opendatainception.io/) - 2600+ Open Data Portals Around the World
+* [Data.gov](https://www.data.gov/) - The home of the U.S. Government’s open data
+
 * [The National Map](https://nationalmap.gov/) - USGS topographic data portal
 * [Natural Earth](http://www.naturalearthdata.com/)
 
