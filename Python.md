@@ -1,5 +1,6 @@
 ## Resources
 * [Python GIS Resources](https://pythongisresources.wordpress.com/)
+* [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
 * [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
 
 
