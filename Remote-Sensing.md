@@ -1,0 +1,1 @@
+* [Remote Sensing — Open Access Journal](http://www.mdpi.com/journal/remotesensing) - [MPDI](http://www.mdpi.com/) open access journals
