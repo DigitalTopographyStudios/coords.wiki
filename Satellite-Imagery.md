@@ -24,7 +24,8 @@
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
 
 ## Articles & Resources
-  * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
+* [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
+* [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
 
 ## Misc
 * [TermTrack](https://github.com/trehn/termtrack) - Track orbiting objects (such as the International Space Station) in your terminal!
