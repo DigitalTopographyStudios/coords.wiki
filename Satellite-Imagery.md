@@ -9,6 +9,12 @@
 
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
 
+* Landsat
+  * Data
+    * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
+  * Articles & Resources
+    * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
+
 ## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
 * [The Space Journalism Handbook](http://spacejournalismhandbook.com/)
@@ -17,6 +23,8 @@
 * [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
 
+## Articles & Resources
+  * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
 
 ## Misc
 * [TermTrack](https://github.com/trehn/termtrack) - Track orbiting objects (such as the International Space Station) in your terminal!
