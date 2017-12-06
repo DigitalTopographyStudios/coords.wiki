@@ -7,6 +7,8 @@
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
 * [Radient.Earth](https://radiant.earth/) - Open geospatial data for positive global impact, and improved decision-making
 
+* [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
+
 ## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
 * [The Space Journalism Handbook](http://spacejournalismhandbook.com/)
