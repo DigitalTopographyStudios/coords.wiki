@@ -2,7 +2,7 @@
 * [Python GIS Resources](https://pythongisresources.wordpress.com/)
 * [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
 * [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
-* [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [jacquestardie](https://gist.github.com/jacquestardie)
+* [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [Jacques Tardie](https://gist.github.com/jacquestardie)
 
 ## Libraries & Tools
 * [GeoPandas](http://geopandas.org/) - GeoPandas is an open source project to make working with geospatial data in python easier. 
