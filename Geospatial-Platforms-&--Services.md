@@ -7,6 +7,8 @@
 * [Here](https://here.com)
 * [Bing Maps Portal](https://www.bingmapsportal.com/)
 
+* [Raster Foundry](https://www.rasterfoundry.com/)
+
 ## Open Source
 * [Geonode](http://geonode.org)
      * [Cartoview](http://www.cartologic.com/cartoview) - "Cartoview extends the popular GeoNode SDI to provide the ability to create, share, and visualize GIS Web Mapping Applications very easily and very quickly from the browser without programming."
