@@ -7,7 +7,7 @@
 * [GEO BLOGS](https://www.benjaminspaulding.com/blogs/) - Benjamin Spaulding
 * [MasterMaps](http://blog.mastermaps.com/) - Bjørn Sandvik: Web mapping and GIS freelancer based in Oslo, Norway
 * [Maps for the Web](http://www.web-maps.com/gisblog) - Randy George
-
+* [KRSTN](http://krstn.eu/) - Remote Sensing, Python, Spatial Data Science blog by [Kersten](https://github.com/Fernerkundung)
 
 ## Blog lists
 * [Wiki.GIS.com - List of GIS-related Blogs](http://wiki.gis.com/wiki/index.php/List_of_GIS-related_Blogs)
