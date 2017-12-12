@@ -25,5 +25,6 @@
 
 * [makesurface](https://github.com/mapbox/make-surface) - Raster --> vector surface creation tools in python from Mapbox
 
+* [python-awips](http://python-awips.readthedocs.io) - Python AWIPS Data Access Framework: AWIPS is a weather display and analysis package developed by the National Weather Service for operational forecasting.
 
 
