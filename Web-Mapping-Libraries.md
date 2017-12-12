@@ -1,6 +1,10 @@
 # Web Mapping Libraries
 
 * [Leaflet](http://leafletjs.com/) - JavaScript library for interactive maps
+    * Plugins
+        * [georaster-layer-for-leaflet](https://github.com/GeoTIFF/georaster-layer-for-leaflet)
+        * [leaflet-geotiff](https://github.com/stuartmatthews/leaflet-geotiff) - A LeafletJS plugin for displaying geoTIFF raster data.
+
 * MapboxGL
 * Tangram - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
