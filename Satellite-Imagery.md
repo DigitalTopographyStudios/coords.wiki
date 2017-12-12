@@ -23,6 +23,9 @@
 * [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
 
+## Tools
+* [bv](https://github.com/daleroberts/bv) - Quickly view satellite imagery, hyperspectral imagery, and machine learning image outputs directly in your iTerm2 terminal.
+
 ## Articles & Resources
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
 * [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
