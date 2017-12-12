@@ -9,3 +9,6 @@
 * [Terria.io / Terria.js](http://terria.io/) - An open-source framework for web-based geospatial catalog explorers
 
 * [Google Earth Engine](https://earthengine.google.com/)
+
+* [First Draft GIS ](https://firstdraftgis.com/) - First Draft GIS is a completely open source website that automatically generates the first draft of a map for you.
+
