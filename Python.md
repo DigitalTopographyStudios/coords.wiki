@@ -28,5 +28,5 @@
 * [python-awips](http://python-awips.readthedocs.io) - Python AWIPS Data Access Framework: AWIPS is a weather display and analysis package developed by the National Weather Service for operational forecasting.
 
 * [Jupyter Notebook](https://jupyter.org/)
-     *[Earth Science and Geospatial data notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#earth-science-and-geo-spatial-data) - Notebooks from [A Gallery of Interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
+     * [Earth Science and Geospatial data notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#earth-science-and-geo-spatial-data) - Notebooks from [A Gallery of Interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
 
