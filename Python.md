@@ -29,4 +29,6 @@
 
 * [Jupyter Notebook](https://jupyter.org/)
      * [Earth Science and Geospatial data notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#earth-science-and-geo-spatial-data) - Notebooks from [A Gallery of Interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
+        * [EarthPy](http://earthpy.org/) - A collection of IPython notebooks with examples of Earth Science related Python code
+        * [Python for Geosciences](https://nbviewer.jupyter.org/github/koldunovn/python_for_geosciences) - A short overview of how Python is used in science and particularly in geosciences. [Github Repo](https://github.com/koldunovn/python_for_geosciences)
 
