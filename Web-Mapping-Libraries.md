@@ -24,6 +24,14 @@
 * [KothicJS](https://github.com/kothic/kothic-js)
 
 ## Web Tiles
+
+* [List of OSM-based services](http://wiki.openstreetmap.org/wiki/List_of_OSM-based_services)
+
+### Tile sets
+
+* [Tile servers](http://wiki.openstreetmap.org/wiki/Tile_servers) - List of tile servers from OSM
+
+### Tools
 * [marblecutter](https://github.com/mojodna/marblecutter) - Standalone Python / Flask and Lambda-based dynamic tiler for S3-hosted GeoTIFFs.
 * [Rio-tiler](https://github.com/mapbox/rio-tiler) - Rasterio plugin to serve Mercator tiles from landsat, sentinel or other AWS hosted raster, from Mapbox
 * [landsat-tiler](https://github.com/mapbox/landsat-tiler) - Create a highly customizable serverless tile server for Amazon's Landsat Public Dataset. This project is based on rio-tiler python library.
