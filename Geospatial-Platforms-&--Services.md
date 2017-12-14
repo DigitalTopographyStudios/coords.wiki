@@ -12,6 +12,7 @@
 ## Open Source
 * [Geonode](http://geonode.org)
      * [Cartoview](http://www.cartologic.com/cartoview) - "Cartoview extends the popular GeoNode SDI to provide the ability to create, share, and visualize GIS Web Mapping Applications very easily and very quickly from the browser without programming."
+* [geOrchestra](http://www.georchestra.org/) - geOrchestra is a free, modular and interoperable Spatial Data Infrastructure software born
 
 ## Web Map Services
 * [Mapme](https://mapme.com/)
