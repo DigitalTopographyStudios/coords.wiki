@@ -5,6 +5,10 @@
 * [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [Jacques Tardie](https://github.com/jacquestardie)
 
 ## Libraries & Tools
+
+* [geopython](http://geopython.github.io/) - geopython is a [GitHub organization](https://github.com/geopython) comprised of Python projects related to geospatial.
+    * [OWSLib](http://geopython.github.io/OWSLib/) - Python package for client programming with Open Geospatial Consortium (OGC) web service
+
 * [GeoPandas](http://geopandas.org/) - GeoPandas is an open source project to make working with geospatial data in python easier. 
 
 * [GeoRasters](https://github.com/ozak/georasters) - The GeoRasters package is a python module that provides a fast and flexible tool to work with GIS raster files.
