@@ -3,6 +3,7 @@
 * [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
 * [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
 * [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [Jacques Tardie](https://github.com/jacquestardie)
+* [Working with Spatio-temporal data in Python](https://annefou.github.io/metos_python/) - Workshop introducing Python for analyzing and visualizing spatial-temporal data
 
 ## Libraries & Tools
 
