@@ -23,6 +23,8 @@
 
 * [KothicJS](https://github.com/kothic/kothic-js)
 
+* [elasticterrain](http://elasticterrain.xyz) - Brief ephemeral animations shear the terrain and use motion to enhance depth perception. 
+
 ## Web Tiles
 
 * [List of OSM-based services](http://wiki.openstreetmap.org/wiki/List_of_OSM-based_services)
