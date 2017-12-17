@@ -1,3 +1,7 @@
+## Help
+
+* [Geographic Information Systems Stack Exchange](https://gis.stackexchange.com/) - Question and answer site for cartographers, geographers and GIS professionals.
+
 ## Wiki
 * [Wiki.GIS.com - The GIS Encyclopedia](http://wiki.gis.com)
 
