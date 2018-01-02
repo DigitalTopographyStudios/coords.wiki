@@ -3,6 +3,8 @@
     [GeoHackWeek Github](https://github.com/geohackweek)
 * [OSGeo Educational Content Inventory](http://www.osgeo.org/educational_content)
 
+* [mapschool](http://mapschool.io/) - A free introduction to geo
+
 ## Tutorials
 
 ### Python 
