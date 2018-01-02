@@ -46,4 +46,6 @@
 * [OSM Wiki - Frameworks](https://wiki.openstreetmap.org/wiki/Frameworks)
 * [Top 19 geovisualization tools, APIs and libraries that will let you create beautiful web maps](http://geoawesomeness.com/top-19-online-geovisualization-tools-apis-libraries-beautiful-maps/) - [Geoawesomeness](http://geoawesomeness.com) article
 
+* [The Hitchhacker’s Guide To Tiled Maps](http://www.liedman.net/tiled-maps/) - Introduction to the concept of tiled maps
+
 TODO: Comparison Table
