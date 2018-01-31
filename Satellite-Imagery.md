@@ -11,6 +11,7 @@
 
 * Landsat
   * Data
+    * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
     * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
   * Articles & Resources
     * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
