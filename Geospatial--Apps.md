@@ -7,3 +7,5 @@
 * [MangoMap](https://mangomap.com/) - Create fully featured web maps in minutes, without writing a single line of code.
 
 * [Mapcite](http://www.mapcite.com) -  Location Data Platform
+
+* [Detour](https://platform.detour.com/) - Map powered audio tours
