@@ -53,5 +53,6 @@
 * [StoryMapJS](https://storymap.knightlab.com/) - StoryMapJS is a free tool to help you tell stories on the web that highlight the locations of a series of events. 
 * [Odyssey.js](https://cartodb.github.io/odyssey.js) - A simple way for journalists, designers, and creators to weave interactive stories
 * [ArcGIS Story Maps](https://storymaps.arcgis.com/en/)
+* [Storymap.js](https://github.com/jakobzhao/storymap) - A javascript library for storytelling with web maps.
 
 TODO: Comparison Table
