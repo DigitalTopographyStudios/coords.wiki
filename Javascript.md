@@ -1,0 +1,1 @@
+[JavaScript Topology Suite (JSTS)](https://bjornharrtell.github.io/jsts/) - A library of spatial predicates and functions for processing geometry conforming to the Simple Features Specification for SQL published by the Open Geospatial Consortium. Javascript port of [Java Topology Suite](https://github.com/locationtech/jts)
