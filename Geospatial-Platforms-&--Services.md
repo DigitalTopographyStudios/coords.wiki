@@ -9,6 +9,10 @@
 
 * [Raster Foundry](https://www.rasterfoundry.com/)
 
+* [geocode.earth](https://geocode.earth/) - Post Mapzen replacement for any Pelias-based geocoder.
+* [nextzen](https://www.nextzen.org/) - Long-term support for Mapzen maps, vector & terrain tiles
+
+
 ## Open Source
 * [Geonode](http://geonode.org)
      * [Cartoview](http://www.cartologic.com/cartoview) - "Cartoview extends the popular GeoNode SDI to provide the ability to create, share, and visualize GIS Web Mapping Applications very easily and very quickly from the browser without programming."
