@@ -6,6 +6,8 @@
 * [The National Map](https://nationalmap.gov/) - USGS topographic data portal
 * [Natural Earth](http://www.naturalearthdata.com/)
 
+* [geonames](http://www.geonames.org/) - Geographical database covers all countries and contains over eleven million placenames
+
 ## Platforms
 
 * [Koordinates](https://koordinates.com/) - Visualize geospatial data
