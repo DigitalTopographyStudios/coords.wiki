@@ -5,3 +5,5 @@
 * [A Journey in Signal processing with IPython](https://github.com/jfbercher/LecturesSignalProcessing) - A Series of lectures given at ESIEE-Paris, ISBS-Paris, ENSG, by [J.-F. Bercher](https://github.com/jfbercher)
 
 * [jacquestardie/remote github repo](https://github.com/jacquestardie/remote) - Remote sensing datasets and sources
+
+*[Ocean Optics Book](http://www.oceanopticsbook.info/) - optical oceanography and ocean color remote sensing
