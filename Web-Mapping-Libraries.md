@@ -5,7 +5,8 @@
         * [georaster-layer-for-leaflet](https://github.com/GeoTIFF/georaster-layer-for-leaflet)
         * [leaflet-geotiff](https://github.com/stuartmatthews/leaflet-geotiff) - A LeafletJS plugin for displaying geoTIFF raster data.
 
-* MapboxGL
+* [MapboxGL](https://www.mapbox.com/mapbox-gl-js)
+  * [awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - Vector Tiles resources from [Mapbox](https://mapbox.com)
 * Tangram - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
   * [awesome-openlayers](https://github.com/webgeodatavore/awesome-openlayers) - "Awesome" OpenLayers resources from [webgeodatavore](https://github.com/webgeodatavore)
