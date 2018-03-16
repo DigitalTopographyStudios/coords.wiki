@@ -8,6 +8,7 @@
 * MapboxGL
 * Tangram - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
+  * [awesome-openlayers](https://github.com/webgeodatavore/awesome-openlayers) - "Awesome" OpenLayers resources from [webgeodatavore](https://github.com/webgeodatavore)
 * D3 Geo
 
 * Carto
