@@ -8,6 +8,8 @@
 
 * [geonames](http://www.geonames.org/) - Geographical database covers all countries and contains over eleven million placenames
 
+* [Hazards Data Distribution System (HDDS) Explorer](https://hddsexplorer.usgs.gov/) - USGS portal for disaster data
+
 ## Platforms
 
 * [Koordinates](https://koordinates.com/) - Visualize geospatial data
