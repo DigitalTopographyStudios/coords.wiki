@@ -27,6 +27,7 @@
 
 ## Tools
 * [bv](https://github.com/daleroberts/bv) - Quickly view satellite imagery, hyperspectral imagery, and machine learning image outputs directly in your iTerm2 terminal.
+* [tv](https://github.com/daleroberts/tv) - Quickly view (satellite) imagery directly in your terminal using Unicode 9.0 characters and true color.
 
 ## Articles & Resources
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
