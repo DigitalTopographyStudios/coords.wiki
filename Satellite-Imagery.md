@@ -23,6 +23,7 @@
 ## Image Processing
 * [GIS Lounge - Open Source Imagery Processing](https://www.gislounge.com/open-source-imagery-processing/) - TODO: add these links elsewhere
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
+* [mapbox / montilecarlo](https://github.com/mapbox/montilecarlo)
 
 ## Tools
 * [bv](https://github.com/daleroberts/bv) - Quickly view satellite imagery, hyperspectral imagery, and machine learning image outputs directly in your iTerm2 terminal.
