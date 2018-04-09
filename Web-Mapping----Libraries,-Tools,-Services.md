@@ -53,7 +53,9 @@
 * [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
 * [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
 
-### Tile / WMS downloaders
+### Tile / WMS / downloaders & scrapers
+* [Tilescraping](https://github.com/JasonSanford/tilescraping) 
+* [the-ultimate-tile-stitcher](https://github.com/stamen/the-ultimate-tile-stitcher) - Scrape and stitch tiels
 * [Tile downloading OSM Wiki](https://wiki.openstreetmap.org/wiki/Category:Tile_downloading)
 * [wms-downloader](https://github.com/stadt-bielefeld/wms-downloader) - NodeJS WMS downloader
 * [WMS Downloader](http://geotrix.eu/) -  Download map tiles from Web Map Services (WMS) for ArcGIS or Windows. (Paid)
