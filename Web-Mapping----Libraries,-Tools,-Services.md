@@ -34,11 +34,38 @@
 ### Tile sets
 
 * [Tile servers](http://wiki.openstreetmap.org/wiki/Tile_servers) - List of tile servers from OSM
+* [OpenMapTiles.org](https://openmaptiles.org/) - Open-source maps made for self-hosting
+    * [OpenMapTiles.com](https://openmaptiles.com/) - Self-hosted maps
+* [OpenTopoMap](https://www.opentopomap.org) - Topographic map generated from the data in the OpenStreetMap and SRTM elevation data
+
 
 ### Tools
 * [marblecutter](https://github.com/mojodna/marblecutter) - Standalone Python / Flask and Lambda-based dynamic tiler for S3-hosted GeoTIFFs.
 * [Rio-tiler](https://github.com/mapbox/rio-tiler) - Rasterio plugin to serve Mercator tiles from landsat, sentinel or other AWS hosted raster, from Mapbox
 * [landsat-tiler](https://github.com/mapbox/landsat-tiler) - Create a highly customizable serverless tile server for Amazon's Landsat Public Dataset. This project is based on rio-tiler python library.
+
+* [Maperitive](http://maperitive.net/) - Desktop application for drawing maps based on OpenStreetMap and GPS data. 
+
+* [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
+* [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
+* [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
+
+### Tile / WMS downloaders
+* [Tile downloading OSM Wiki](https://wiki.openstreetmap.org/wiki/Category:Tile_downloading)
+* [wms-downloader](https://github.com/stadt-bielefeld/wms-downloader) - NodeJS WMS downloader
+* [Taho](https://wiki.openstreetmap.org/wiki/Taho) - Download tool for osm-Tiles and vector maps for offline map tools.
+* [Google Maps Tile Investigator](https://www.magnetforensics.com/free-tool-google-maps-tile-investigator/) - Download coordinates and investigate Google Maps tiles 
+* [ianwcarlson/map-tile-downloader](https://github.com/ianwcarlson/map-tile-downloader) - 
+NodeJS module that calculates a square area and downloads all the map tiles contained in that area at the specified zoom levels.
+    * [chriswhong/map-tile-downloader](https://github.com/chriswhong/map-tile-downloader) - Fork of [Ian Carlson's ](https://github.com/ianwcarlson) [map-tile-downloader]((https://github.com/ianwcarlson/map-tile-downloader)
+* [TileDownloader](https://sourceforge.net/projects/tiledownloader/) - A windows program for bulk downloading selections of OpenStreetMap tiles from selected servers. Written in Visual Basic.
+* [Mobile Atlas Creator](http://mobac.sourceforge.net/) - Welcome to Mobile Atlas Creator
+Mobile Atlas Creator (formerly known as TrekBuddy Atlas Creator) is an open source (GPL) program which creates offline atlases for GPS handhelds and cell phone applications like TrekBuddy, AndNav and other Android and WindowsCE based applications.
+* [OSMtiledownloader](https://wiki.openstreetmap.org/wiki/OSMtiledownloader) - Windows application for downloading OSM tiles from an area defined by a GPX track.
+* [JTileDownloader](https://wiki.openstreetmap.org/wiki/JTileDownloader) - Java application for downloading OSM tiles. 
+
+## Services
+* [MapTiler Tile Hosting](https://www.tilehosting.com/) - Map hosting service compatible with most of the popular mapping components 
 
 ## Resources:
 
