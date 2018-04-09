@@ -48,12 +48,16 @@
 
 * [MapTiler](https://www.maptiler.com/) - Prepare and publish your own zoomable maps
 * [Maperitive](http://maperitive.net/) - Desktop application for drawing maps based on OpenStreetMap and GPS data. 
+* [TileCloud](https://github.com/camptocamp/tilecloud) - A powerful utility for generating, managing, transforming, and visualizing map tiles in multiple formats.
 
 * [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
 * [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
 * [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
 
 ### Tile / WMS / downloaders & scrapers
+* [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) - A Leaflet library that downloads map tiles and uses them offline.
+* [OSM-Tiles-Downloader](https://github.com/Gil-Epshtain/OSM-Tiles-Downloader) - Download Open-Street-Map Tiles from the OSM server
+* [Map-tile-downloader](https://github.com/Nakadale/Map-tile-downloader) - map tile dowenloader for pgs
 * [speedy-tile-downloader](https://github.com/aecavac/speedy-tile-downloader) - Java tile downloader
 * [tile-downloader](https://github.com/mapswipe/tile-downloader) - Takes a latitude, longitude, and tile zoom level for a given tile server and outputs a tile URL.
 * [Map-Tile-Downloader](https://github.com/collinprice/Map-Tile-Downloader) - PHP utility for downloading map tiles around a given gps coordinate.
