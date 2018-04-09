@@ -44,6 +44,9 @@
 * [Rio-tiler](https://github.com/mapbox/rio-tiler) - Rasterio plugin to serve Mercator tiles from landsat, sentinel or other AWS hosted raster, from Mapbox
 * [landsat-tiler](https://github.com/mapbox/landsat-tiler) - Create a highly customizable serverless tile server for Amazon's Landsat Public Dataset. This project is based on rio-tiler python library.
 
+* [tileserver-php](https://github.com/klokantech/tileserver-php) - [MapTiler](https://www.maptiler.com/) and MBTiles maps via WMTS for PHP. 
+
+* [MapTiler](https://www.maptiler.com/) - Prepare and publish your own zoomable maps
 * [Maperitive](http://maperitive.net/) - Desktop application for drawing maps based on OpenStreetMap and GPS data. 
 
 * [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
@@ -53,6 +56,7 @@
 ### Tile / WMS downloaders
 * [Tile downloading OSM Wiki](https://wiki.openstreetmap.org/wiki/Category:Tile_downloading)
 * [wms-downloader](https://github.com/stadt-bielefeld/wms-downloader) - NodeJS WMS downloader
+* [WMS Downloader](http://geotrix.eu/) -  Download map tiles from Web Map Services (WMS) for ArcGIS or Windows. (Paid)
 * [Taho](https://wiki.openstreetmap.org/wiki/Taho) - Download tool for osm-Tiles and vector maps for offline map tools.
 * [Google Maps Tile Investigator](https://www.magnetforensics.com/free-tool-google-maps-tile-investigator/) - Download coordinates and investigate Google Maps tiles 
 * [ianwcarlson/map-tile-downloader](https://github.com/ianwcarlson/map-tile-downloader) - 
