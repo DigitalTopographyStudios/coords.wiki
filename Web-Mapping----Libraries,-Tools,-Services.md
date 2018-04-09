@@ -54,6 +54,10 @@
 * [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
 
 ### Tile / WMS / downloaders & scrapers
+* [speedy-tile-downloader](https://github.com/aecavac/speedy-tile-downloader) - Java tile downloader
+* [tile-downloader](https://github.com/mapswipe/tile-downloader) - Takes a latitude, longitude, and tile zoom level for a given tile server and outputs a tile URL.
+* [Map-Tile-Downloader](https://github.com/collinprice/Map-Tile-Downloader) - PHP utility for downloading map tiles around a given gps coordinate.
+* [https://github.com/nst/gmap_tiles](https://github.com/nst/gmap_tiles) - Python utility to download and merge Google Maps tiles
 * [Tilescraping](https://github.com/JasonSanford/tilescraping) 
 * [the-ultimate-tile-stitcher](https://github.com/stamen/the-ultimate-tile-stitcher) - Scrape and stitch tiels
 * [Tile downloading OSM Wiki](https://wiki.openstreetmap.org/wiki/Category:Tile_downloading)
