@@ -12,6 +12,7 @@
 * [geocode.earth](https://geocode.earth/) - Post Mapzen replacement for any Pelias-based geocoder.
 * [nextzen](https://www.nextzen.org/) - Long-term support for Mapzen maps, vector & terrain tiles
 
+* [NextGIS](http://nextgis.com) - Browser based GIS service.
 
 ## Open Source
 * [Geonode](http://geonode.org)
