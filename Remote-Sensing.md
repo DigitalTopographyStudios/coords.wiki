@@ -1,5 +1,7 @@
 * [Remote Sensing — Open Access Journal](http://www.mdpi.com/journal/remotesensing) - [MPDI](http://www.mdpi.com/) open access journals
 
+* [LearnEO!](http://www.learn-eo.org) - Hands-on lessons in the use of EO data
+
 * [attibalazs/awesome-remote-sensing](https://github.com/attibalazs/awesome-remote-sensing) - Remote sensing awesome list
 
 * [GEOBIA](http://wiki.ucalgary.ca/page/GEOBIA) - GEO-Object-Based Image Analysis 
