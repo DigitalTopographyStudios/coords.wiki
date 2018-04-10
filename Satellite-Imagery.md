@@ -31,6 +31,10 @@
 * [ascii_qgis](https://github.com/NathanW2/ascii_qgis) - ASCII maps for QGIS projects
 * [gj2ascii](https://github.com/geowurster/gj2ascii) - Render spatial vectors as ASCII and/or emoji on the command line with Python.
 
+## Aggregations
+
+* [Github Topic Satellite Imagery](https://github.com/topics/satellite-imagery)
+
 ## Articles & Resources
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
 * [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
