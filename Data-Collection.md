@@ -1,4 +1,5 @@
 
+* [MapRoulette](http://maproulette.org) -  Bug fixing tool (or is it a game?) for OpenStreetMap.
 * [GeoPaparazzi](http://geopaparazzi.github.io/geopaparazzi/)
 * [Geo Data Collect](https://github.com/hotosm/Geo-Data-Collect) - Formerly Humanitarian OpenStreetMap Collect or HOSM-Collect
 * [CrowdMap](https://crowdmap.com/)
