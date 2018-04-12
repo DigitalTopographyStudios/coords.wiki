@@ -10,8 +10,9 @@
 
 * [Hazards Data Distribution System (HDDS) Explorer](https://hddsexplorer.usgs.gov/) - USGS portal for disaster data
 
-## Open Street Maps
-
+## Open Street Map
+* [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
+* [OSM Buildings](https://osmbuildings.org) - World wide building data 
 * [OSM QA TILES](https://osmlab.github.io/osm-qa-tiles/) - OpenStreetMap data as Mapbox Vector Tiles in an MBTiles file for data analysis.
 
 ## Platforms
