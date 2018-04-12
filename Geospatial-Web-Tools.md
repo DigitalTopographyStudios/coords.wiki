@@ -1,4 +1,6 @@
-* [GeoJson.io](http://geojson.io)
+* [GeoJson.io](http://geojson.io) - Edit geojson in the browser.
+* [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
+
 * [MapShaper](mapshaper.org)
 * [Mapzen Who's on First Spelunker](https://whosonfirst.mapzen.com/spelunker/)
 
