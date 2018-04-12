@@ -10,6 +10,10 @@
 
 * [Hazards Data Distribution System (HDDS) Explorer](https://hddsexplorer.usgs.gov/) - USGS portal for disaster data
 
+## Open Street Maps
+
+* [OSM QA TILES](https://osmlab.github.io/osm-qa-tiles/) - OpenStreetMap data as Mapbox Vector Tiles in an MBTiles file for data analysis.
+
 ## Platforms
 
 * [Koordinates](https://koordinates.com/) - Visualize geospatial data
