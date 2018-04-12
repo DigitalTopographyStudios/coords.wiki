@@ -1,1 +1,3 @@
-[JavaScript Topology Suite (JSTS)](https://bjornharrtell.github.io/jsts/) - A library of spatial predicates and functions for processing geometry conforming to the Simple Features Specification for SQL published by the Open Geospatial Consortium. Javascript port of [Java Topology Suite](https://github.com/locationtech/jts)
+* [JavaScript Topology Suite (JSTS)](https://bjornharrtell.github.io/jsts/) - A library of spatial predicates and functions for processing geometry conforming to the Simple Features Specification for SQL published by the Open Geospatial Consortium. Javascript port of [Java Topology Suite](https://github.com/locationtech/jts)
+
+* [mapbox/tile-reduce](https://github.com/mapbox/tile-reduce) - TileReduce is a geoprocessing library that implements MapReduce to let you run scalable distributed spatial analysis using JavaScript and Mapbox Vector Tiles. 
