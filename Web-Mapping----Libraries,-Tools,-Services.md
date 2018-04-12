@@ -29,6 +29,11 @@
 
 * [SMALLWORLD.JS](http://mikefowler.me/smallworld.js/) - utility for generating map overviews using GeoJSON and HTML Canvas
 
+## Map Servers
+
+* [kartotherian](https://github.com/kartotherian/kartotherian) - Maps Tile service for [Wikipedia Maps](https://www.mediawiki.org/wiki/Maps)
+
+
 ## Tools
 
 ### GeoJSON
