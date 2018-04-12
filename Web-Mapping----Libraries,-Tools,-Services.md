@@ -29,6 +29,11 @@
 
 * [SMALLWORLD.JS](http://mikefowler.me/smallworld.js/) - utility for generating map overviews using GeoJSON and HTML Canvas
 
+## Tools
+
+### GeoJSON
+* [tmcw/awesome-geojson](https://project-awesome.org/tmcw/awesome-geojson) - GeoJSON utilities that will make your life easier.
+
 ## Web Tiles
 
 * [List of OSM-based services](http://wiki.openstreetmap.org/wiki/List_of_OSM-based_services)
