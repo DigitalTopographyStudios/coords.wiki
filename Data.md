@@ -18,6 +18,7 @@
 * [javnik36/awesome-osm](https://github.com/javnik36/awesome-osm) - List of all osm related awesomeness.
 
 * [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
+* [SRTM Tile Grabber](http://dwtkns.com/srtm/)
 
 ## Platforms
 
