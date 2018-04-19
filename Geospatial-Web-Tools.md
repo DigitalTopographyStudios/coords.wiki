@@ -19,3 +19,5 @@
 * [Map Board](https://board.mapdevcode.co) - Realtime map collaboration tool
 
 * [OSM BBOX Tool](http://norbertrenner.de/osm/bbox.html) - Draw and edit a bounding box to get parameter formats for various OSM tools
+
+* [Maputnik](https://maputnik.github.io) - Visual Map Designer for Mapbox GL [Code](https://github.com/maputnik/editor)
