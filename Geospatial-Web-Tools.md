@@ -17,3 +17,5 @@
 * [epsg.io](http://epsg.io/) - Find a coordinate system and get position on a map.
 
 * [Map Board](https://board.mapdevcode.co) - Realtime map collaboration tool
+
+* [OSM BBOX Tool](http://norbertrenner.de/osm/bbox.html) - Draw and edit a bounding box to get parameter formats for various OSM tools
