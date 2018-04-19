@@ -17,6 +17,8 @@
 ### OSM Aggregations
 * [javnik36/awesome-osm](https://github.com/javnik36/awesome-osm) - List of all osm related awesomeness.
 
+* [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
+
 ## Platforms
 
 * [Koordinates](https://koordinates.com/) - Visualize geospatial data
