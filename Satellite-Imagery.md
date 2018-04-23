@@ -16,6 +16,8 @@
   * Articles & Resources
     * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
 
+* [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
+
 ## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
 * [The Space Journalism Handbook](http://spacejournalismhandbook.com/)
