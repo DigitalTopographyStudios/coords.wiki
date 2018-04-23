@@ -21,11 +21,10 @@
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
 * [OSM QA TILES](https://osmlab.github.io/osm-qa-tiles/) - OpenStreetMap data as Mapbox Vector Tiles in an MBTiles file for data analysis.
+
 ### OSM Aggregations
 * [javnik36/awesome-osm](https://github.com/javnik36/awesome-osm) - List of all osm related awesomeness.
 
-* [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
-* [SRTM Tile Grabber](http://dwtkns.com/srtm/)
 
 ## Platforms
 
