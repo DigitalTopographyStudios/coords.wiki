@@ -17,6 +17,9 @@
 
 * [Open Litter Map](https://openlittermap.com) - Plastic Pollution Map
 
+* [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
+* [SRTM Tile Grabber](http://dwtkns.com/srtm/)
+
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
