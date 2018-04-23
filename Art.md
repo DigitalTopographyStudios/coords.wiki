@@ -1,0 +1,1 @@
+[abstract season changes](http://abstractseasonchanges.tumblr.com/) - Blog with Satellite imagery by [Elena Radice (LRA)](http://leraneacide-portfolio.tumblr.com/)
