@@ -24,6 +24,8 @@
 * [pyproj](https://github.com/jswhit/pyproj) - python interface to [PROJ4](http://proj4.org/) library for cartographic transformations
    * [pyproj Github](https://github.com/jswhit/pyproj)
 
+* [Telluric](http://telluric.readthedocs.io) - Python library to manage vector and raster geospatial data in an interactive and easy way.
+
 * [Matplotlib Basemap ](http://matplotlib.org/basemap/) - Library for plotting 2D data on maps in Python.
 * [Folium](https://python-visualization.github.io/folium/) - Leaflet.js maps for Python
     * [Folium Github](https://github.com/python-visualization/folium) 
