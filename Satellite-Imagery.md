@@ -16,7 +16,7 @@
   * Articles & Resources
     * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
 
-* [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
+* [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
 ## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
@@ -36,6 +36,8 @@
 ## Aggregations
 
 * [Github Topic Satellite Imagery](https://github.com/topics/satellite-imagery)
+
+* [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
 
 ## Articles & Resources
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
