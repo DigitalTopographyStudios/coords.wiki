@@ -11,6 +11,7 @@
 * [Hazards Data Distribution System (HDDS) Explorer](https://hddsexplorer.usgs.gov/) - USGS portal for disaster data
 
 * [Resource Watch](https://resourcewatch.org/) - Datasets on the planet's resources for sustainability
+* [Planet Watchers](https://www.planetwatchers.com/) - Analytics for Natural Resources
 
 * [Open Litter Map](https://openlittermap.com) - Plastic Pollution Map
 
