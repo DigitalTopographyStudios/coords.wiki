@@ -15,3 +15,5 @@
 * [ESA STEP - Science Toolbox Exploitation Platform](http://step.esa.int/) - open source toolboxes for the scientific exploitation of Earth Observation missions from the European Space Agency
 
 * [EO College](https://eo-college.org/) - Earth Observation courses from the European Space Agency
+
+* [Eagle Science](http://eagle-science.org/) - applied EArth Observation and Geoanalysis of the Living Environment: Courses in applied Remote Sensing
