@@ -11,3 +11,5 @@
 * [jacquestardie/remote github repo](https://github.com/jacquestardie/remote) - Remote sensing datasets and sources
 
 * [Ocean Optics Book](http://www.oceanopticsbook.info/) - optical oceanography and ocean color remote sensing
+
+* [ESA STEP - Science Toolbox Exploitation Platform](http://step.esa.int/) - open source toolboxes for the scientific exploitation of Earth Observation missions  from the European Space Agency
