@@ -20,7 +20,7 @@
 * [Climate Central - Surging Seas](http://sealevel.climatecentral.org/) - interactive tools and datasets on sea level rise
 
 * [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
-* [SRTM Tile Grabber](http://dwtkns.com/srtm/)
+* [SRTM Tile Grabber](http://dwtkns.com/srtm/) 
 
 * [NOAAView](https://www.nnvl.noaa.gov/view/globaldata.html) - NOAA data exploration tool
 
