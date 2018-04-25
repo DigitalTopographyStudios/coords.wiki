@@ -14,8 +14,10 @@
 
 * [Resource Watch](https://resourcewatch.org/) - Datasets on the planet's resources for sustainability
 * [Planet Watchers](https://www.planetwatchers.com/) - Analytics for Natural Resources
+* [Climate Watch](https://www.climatewatchdata.org/) -  open data, visualizations and analysis to help policymakers, researchers and other stakeholders gather insights on countries' climate progress.
 
 * [Open Litter Map](https://openlittermap.com) - Plastic Pollution Map
+* [Climate Central - Surging Seas](http://sealevel.climatecentral.org/) - interactive tools and datasets on sea level rise
 
 * [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
 * [SRTM Tile Grabber](http://dwtkns.com/srtm/)
