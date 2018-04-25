@@ -1,4 +1,9 @@
 * [GeoJson.io](http://geojson.io) - Edit geojson in the browser.
+
+* [GeoJSON Maps](https://geojson-maps.ash.ms/) - Create simplified GeoJSON regions in the browser
+    * [AshKyd/geojson-regions](https://github.com/AshKyd/geojson-regions) 
+
+
 * [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
 
 * [MapShaper](mapshaper.org)
