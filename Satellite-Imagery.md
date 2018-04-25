@@ -6,6 +6,8 @@
   * [Education and Research](https://www.planet.com/products/education-and-research/)
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
 * [Radient.Earth](https://radiant.earth/) - Open geospatial data for positive global impact, and improved decision-making
+* [Satellogic Open Impact](https://github.com/satellogic/open-impact) - Repository to quickstart impact work with Satellogic [hyperspectral] data 
+    * [Telluric Explorer](https://telluric.satellogic.com)
 
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
 
@@ -34,6 +36,8 @@
 * [tv](https://github.com/daleroberts/tv) - Quickly view (satellite) imagery directly in your terminal using Unicode 9.0 characters and true color.
 * [ascii_qgis](https://github.com/NathanW2/ascii_qgis) - ASCII maps for QGIS projects
 * [gj2ascii](https://github.com/geowurster/gj2ascii) - Render spatial vectors as ASCII and/or emoji on the command line with Python.
+* [telluric](https://github.com/satellogic/telluric) - telluric is a Python library by Satellogic to manage vector and raster geospatial data in an interactive and easy way
+
 
 ## Aggregations
 
