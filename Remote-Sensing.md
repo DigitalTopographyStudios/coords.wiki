@@ -12,4 +12,6 @@
 
 * [Ocean Optics Book](http://www.oceanopticsbook.info/) - optical oceanography and ocean color remote sensing
 
-* [ESA STEP - Science Toolbox Exploitation Platform](http://step.esa.int/) - open source toolboxes for the scientific exploitation of Earth Observation missions  from the European Space Agency
+* [ESA STEP - Science Toolbox Exploitation Platform](http://step.esa.int/) - open source toolboxes for the scientific exploitation of Earth Observation missions from the European Space Agency
+
+* [EO College](https://eo-college.org/) - Earth Observation courses from the European Space Agency
