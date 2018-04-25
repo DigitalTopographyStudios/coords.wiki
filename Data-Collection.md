@@ -15,3 +15,4 @@
 
 ## Citizen Science
 * [iNatuarlist](https://www.inaturalist.org/) - Citizen science nature observations tool and dataset
+* [Open Explorer](https://openexplorer.nationalgeographic.com/) - Platform for sharing and creating expedition stories and interactive maps
