@@ -11,3 +11,7 @@
 * [bjornharrtell/topolis](https://github.com/bjornharrtell/topolis) - JavaScript library implementing two dimensional planar topology representation and operations
 
 * [Geo-Maps](https://github.com/simonepri/geo-maps) - Programmatically extract maps from open databases like OpenStreetMap as GeoJSON
+
+## Node
+* [node-gdal](https://github.com/naturalatlas/node-gdal) - Node.js bindings for GDAL 
+    * [node-gdal docs](https://naturalatlas.github.io/node-gdal/classes/gdal.html)
