@@ -12,6 +12,8 @@
 
 * [GeoPandas](http://geopandas.org/) - GeoPandas is an open source project to make working with geospatial data in python easier. 
 
+* [The Remote Sensing and GIS Software Library (RSGISLib)](https://www.rsgislib.org) - Collection of tools for processing remote sensing and GIS datasets accessed using Python bindings or an XML interface.
+
 * [GeoRasters](https://github.com/ozak/georasters) - The GeoRasters package is a python module that provides a fast and flexible tool to work with GIS raster files.
 * [Rasterio](https://github.com/mapbox/rasterio) - Rasterio reads and writes geospatial raster datasets
 
