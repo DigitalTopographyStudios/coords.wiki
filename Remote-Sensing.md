@@ -17,3 +17,8 @@
 * [EO College](https://eo-college.org/) - Earth Observation courses from the European Space Agency
 
 * [Eagle Science](http://eagle-science.org/) - applied EArth Observation and Geoanalysis of the Living Environment: Courses in applied Remote Sensing
+
+## Tools
+
+* [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
+    * [Monteverdi](https://www.orfeo-toolbox.org/tag/monteverdi/) - GUI for Orfeo Toolbox
