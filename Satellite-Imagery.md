@@ -32,11 +32,12 @@
 * [mapbox / montilecarlo](https://github.com/mapbox/montilecarlo)
 
 ## Tools
+* [telluric](https://github.com/satellogic/telluric) - telluric is a Python library by Satellogic to manage vector and raster geospatial data in an interactive and easy way
+* [Open Data Cube](https://www.opendatacube.org/) - Open Source project providing data to manage satellite data for Earth Observation.
 * [bv](https://github.com/daleroberts/bv) - Quickly view satellite imagery, hyperspectral imagery, and machine learning image outputs directly in your iTerm2 terminal.
 * [tv](https://github.com/daleroberts/tv) - Quickly view (satellite) imagery directly in your terminal using Unicode 9.0 characters and true color.
 * [ascii_qgis](https://github.com/NathanW2/ascii_qgis) - ASCII maps for QGIS projects
 * [gj2ascii](https://github.com/geowurster/gj2ascii) - Render spatial vectors as ASCII and/or emoji on the command line with Python.
-* [telluric](https://github.com/satellogic/telluric) - telluric is a Python library by Satellogic to manage vector and raster geospatial data in an interactive and easy way
 
 
 ## Aggregations
