@@ -24,6 +24,8 @@
 
 * [NOAAView](https://www.nnvl.noaa.gov/view/globaldata.html) - NOAA data exploration tool
 
+* [Open Data Labs](http://labs.webfoundation.org/) - NGO developing  sustainable open data initiatives that lead to social benefit.
+
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
