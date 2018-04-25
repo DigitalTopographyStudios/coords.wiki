@@ -5,4 +5,6 @@
 ## Maptime
 
 * [Maptime HQ](http://maptime.io/)
+* [Maptime San Francisco / Oakland](https://www.meetup.com/Maptime-SF/)
 * [Maptime Seattle](https://maptimesea.github.io/)
+* [Maptime Davis](https://github.com/MicheleTobias/MaptimeDavis)
