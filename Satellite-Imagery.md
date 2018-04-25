@@ -13,6 +13,8 @@
 
 * [NASA WorldView](https://worldview.earthdata.nasa.gov) - App from NASA's EOSDIS provides the capability to interactively browse over 600 global, full-resolution satellite imagery layers and then download the underlying data. 
 
+* [NASA Visible Earth](https://visibleearth.nasa.gov/) - A catalog of NASA images and animations of our home planet
+
 ## Sensors
 
 ### Landsat
