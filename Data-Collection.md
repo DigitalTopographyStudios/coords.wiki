@@ -12,3 +12,6 @@
   * [MapYourWorld](http://mapyourworld.org)
 * [AmigoCloud](https://www.amigocloud.com)
 * [Ushahidi](https://www.ushahidi.com/)
+
+## Citizen Science
+* [iNatuarlist](https://www.inaturalist.org/) - Citizen science nature observations tool and dataset
