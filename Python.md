@@ -42,4 +42,11 @@
         * [Python for Geosciences](https://nbviewer.jupyter.org/github/koldunovn/python_for_geosciences) - A short overview of how Python is used in science and particularly in geosciences. [Github Repo](https://github.com/koldunovn/python_for_geosciences)
 	* Related
 		* [Binder](https://mybinder.org/) - Turn a GitHub repo into a collection of interactive notebooks
+
+* [geojsonio.py](https://github.com/jwass/geojsonio.py) - Open GeoJSON data on geojson.io
+
+* [JupyterLab Renderers - geojson-extension](https://github.com/jupyterlab/jupyter-
+renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for rendering GeoJSON
+
+
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook
