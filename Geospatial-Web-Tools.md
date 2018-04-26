@@ -1,4 +1,6 @@
-* [GeoJson.io](http://geojson.io) - Edit geojson in the browser.
+* [GeoJSON.io](http://geojson.io) - Edit geojson in the browser.
+
+* [GeoJSON Lint](http://geojsonlint.com/) - GeoJSON validator and linter in the browser
 
 * [GeoJSON Maps](https://geojson-maps.ash.ms/) - Create simplified GeoJSON regions in the browser
     * [AshKyd/geojson-regions](https://github.com/AshKyd/geojson-regions) 
