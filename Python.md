@@ -26,6 +26,9 @@
 * [pyproj](https://github.com/jswhit/pyproj) - python interface to [PROJ4](http://proj4.org/) library for cartographic transformations
    * [pyproj Github](https://github.com/jswhit/pyproj)
 
+* [OSMnx](https://github.com/gboeing/osmnx) - Python for street networks. Retrieve, construct, analyze, and visualize street networks from OpenStreetMap.
+
+
 * [Telluric](http://telluric.readthedocs.io) - Python library to manage vector and raster geospatial data in an interactive and easy way.
 
 * [Matplotlib Basemap ](http://matplotlib.org/basemap/) - Library for plotting 2D data on maps in Python.
