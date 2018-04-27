@@ -28,6 +28,8 @@
 
 * [Geopedia World](http://www.geopedia.world) - Explore local and global spatial data.
 
+* [Transitland](https://transit.land/) - A COMMUNITY-EDITED DATA SERVICE AGGREGATING TRANSIT NETWORKS ACROSS METROPOLITAN AND RURAL AREAS AROUND THE WORLD.
+
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
