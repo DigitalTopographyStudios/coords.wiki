@@ -48,7 +48,7 @@
 * [ascii_qgis](https://github.com/NathanW2/ascii_qgis) - ASCII maps for QGIS projects
 * [gj2ascii](https://github.com/geowurster/gj2ascii) - Render spatial vectors as ASCII and/or emoji on the command line with Python.
 
-# [satellite.js](https://github.com/shashwatak/satellite-js) - Modular set of functions for SGP4 and SDP4 propagation of TLEs.
+[satellite.js](https://github.com/shashwatak/satellite-js) - Modular set of functions for SGP4 and SDP4 propagation of TLEs.
 * [PREDICT](http://www.qsl.net/kd2bd/predict.html) - Open-source, multi-user satellite tracking and orbital prediction program written under the Linux operating system by John A. Magliacane, KD2BD.
     * [JsPredict](https://github.com/nsat/jspredict) - A Javascript port of the popular predict satellite tracking library
     * [pypredict](https://github.com/nsat/pypredict) - PyPredict is a C Python extension directly adapted from the ubiquitous predict satellite tracking command line application. 
