@@ -5,6 +5,9 @@
 * [mapbox/geojson-extent](https://github.com/mapbox/geojson-extent) - Compute an extent given a GeoJSON object.
 
 * [mapbox/geosimplify-js](https://github.com/mapbox/geosimplify-js) - Simplify WGS84 LineStrings using latitude-sensitive thresholds
+    * [simplify-js](https://mourner.github.io/simplify-js/) - tiny high-performance JavaScript polyline simplification library by Vladimir [Agafonkin](http://agafonkin.com/en/), extracted from Leaflet and uses a combination of Douglas-Peucker and Radial Distance algorithms. Works both on browser and server platforms.
+
+* [dobbyscan](https://github.com/mapbox/dobbyscan) - A very fast density based clustering JavaScript library for geographic points. Implements a variation of [DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) with great circle distance metric.
 
 * [geoflatbush](https://github.com/mourner/geoflatbush) - A geographic extension for [flatbush](https://github.com/mourner/flatbush), a very fast static 2D spatial index. Performs nearest neighbors queries for geographic bounding boxes, taking Earth curvature and date line wrapping into account. Similar to [geokdbush](https://github.com/mourner/geokdbush), but for boxes instead of points.
 
