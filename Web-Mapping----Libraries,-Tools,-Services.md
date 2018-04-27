@@ -31,7 +31,12 @@
 
 ## Map Servers
 
+* [TileServer GL](https://github.com/klokantech/tileserver-gl) - Vector and raster maps with GL styles. Server side rendering by Mapbox GL Native. Map tile server for Mapbox GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
 * [kartotherian](https://github.com/kartotherian/kartotherian) - Maps Tile service for [Wikipedia Maps](https://www.mediawiki.org/wiki/Maps)
+* [TileStrata](https://github.com/naturalatlas/tilestrata) - Pluggable "slippy map" tile server that emphasizes code-as-configuration built with Node.js
+* [Node.js tile server](https://github.com/victorparmar/tile-server) - Basic implementation of a node.js based vector tile server with data being served out of a postgis db
+
+
 
 
 ## Tools
