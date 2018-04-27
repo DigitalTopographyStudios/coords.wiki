@@ -29,6 +29,8 @@
 
 * [SMALLWORLD.JS](http://mikefowler.me/smallworld.js/) - utility for generating map overviews using GeoJSON and HTML Canvas
 
+* [flutter_map](https://github.com/apptreesoftware/flutter_map) - A [Flutter](https://flutter.io/) implementation of leaflet.
+
 ## Map Servers
 
 * [TileServer GL](https://github.com/klokantech/tileserver-gl) - Vector and raster maps with GL styles. Server side rendering by Mapbox GL Native. Map tile server for Mapbox GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
