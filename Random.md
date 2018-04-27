@@ -8,4 +8,8 @@
 
 * [TerrainVer](https://github.com/juliango202/TerrainVer) - Worms-style cartoon terrain in JavaScript [juliango202.com/terrainver](https://juliango202.com/terrainver/)
 
+## Non Geo
+
+* [thanks](https://github.com/feross/thanks) - Give thanks to the open source maintainers you depend on! 
+
 
