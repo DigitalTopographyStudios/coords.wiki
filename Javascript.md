@@ -4,6 +4,8 @@
 
 * [mapbox/geojson-extent](https://github.com/mapbox/geojson-extent) - Compute an extent given a GeoJSON object.
 
+* [geoflatbush](https://github.com/mourner/geoflatbush) - A geographic extension for [flatbush](https://github.com/mourner/flatbush), a very fast static 2D spatial index. Performs nearest neighbors queries for geographic bounding boxes, taking Earth curvature and date line wrapping into account. Similar to [geokdbush](https://github.com/mourner/geokdbush), but for boxes instead of points.
+
 * [ironwallaby/delaunay](https://github.com/ironwallaby/delaunay) - Fast Delaunay Triangulation in JavaScript.
 
 * [JavaScript Topology Suite (JSTS)](https://bjornharrtell.github.io/jsts/) - A library of spatial predicates and functions for processing geometry conforming to the Simple Features Specification for SQL published by the Open Geospatial Consortium. Javascript port of [Java Topology Suite](https://github.com/locationtech/jts)
