@@ -4,6 +4,8 @@
 
 * [mapbox/geojson-extent](https://github.com/mapbox/geojson-extent) - Compute an extent given a GeoJSON object.
 
+* [mapbox/geosimplify-js](https://github.com/mapbox/geosimplify-js) - Simplify WGS84 LineStrings using latitude-sensitive thresholds
+
 * [geoflatbush](https://github.com/mourner/geoflatbush) - A geographic extension for [flatbush](https://github.com/mourner/flatbush), a very fast static 2D spatial index. Performs nearest neighbors queries for geographic bounding boxes, taking Earth curvature and date line wrapping into account. Similar to [geokdbush](https://github.com/mourner/geokdbush), but for boxes instead of points.
 
 * [ironwallaby/delaunay](https://github.com/ironwallaby/delaunay) - Fast Delaunay Triangulation in JavaScript.
