@@ -7,6 +7,7 @@
 
 
 * [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
+* [cog-explorer](https://geotiffjs.github.io/cog-explorer) - Visually inspect individual Cloud Optimized GeoTIFFs (COGs) in the browser.
 
 * [MapShaper](mapshaper.org)
 * [Mapzen Who's on First Spelunker](https://whosonfirst.mapzen.com/spelunker/)
