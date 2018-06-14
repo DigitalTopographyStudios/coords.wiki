@@ -18,7 +18,7 @@
 * [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
 ### Guides and other aggregations
-* [Acquiring satellite data¶](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
+* [Acquiring satellite data](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
 
 ## Sensors
