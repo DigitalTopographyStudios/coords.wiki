@@ -16,23 +16,19 @@
 * [NASA Visible Earth](https://visibleearth.nasa.gov/) - A catalog of NASA images and animations of our home planet
 
 ### Guides and other aggregations
-    * [Acquiring satellite data¶](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
-    * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
-
+* [Acquiring satellite data¶](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
+* [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
 
 ## Sensors
-    * [NASA Laadsweb](https://ladsweb.nascom.nasa.gov/)
-    * [Cloudsat](http://www.cloudsat.cira.colostate.edu/quicklooks)
-    * [CALIPSO Data and Information](https://eosweb.larc.nasa.gov/project/calipso/calipso_table) - Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations
 
 ### Landsat
-  * Data
-    * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
-    * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
-    * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
-    * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
-  * Articles & Resources
-    * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
+* Data
+ * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
+ * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
+ * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
+ * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
+ * Articles & Resources
+  * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
 
 * [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
@@ -48,7 +44,10 @@
 * [Modis level 3: Atmosphere](http://modis-atmos.gsfc.nasa.gov/MOD08_D3/)
 * [Modis land](https://modis-land.gsfc.nasa.gov/temp.html)
 
-### Other Sensors/Missions
+### Other Sensors/Missions/Datasets
+* [NASA Laadsweb](https://ladsweb.nascom.nasa.gov/)
+* [Cloudsat](http://www.cloudsat.cira.colostate.edu/quicklooks)
+* [CALIPSO Data and Information](https://eosweb.larc.nasa.gov/project/calipso/calipso_table) - Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations
 * [Global precipitation measurement mission](https://pmm.nasa.gov/index.php?q=data-access/downloads/gpm)
 * [NASA Surface radiation balance](http://eosweb.larc.nasa.gov/project/srb/table_srb.html)
 * [CERES EBAF - Earth radiation budget](http://ceres.larc.nasa.gov/products.php?product-EBAF-TOA)
