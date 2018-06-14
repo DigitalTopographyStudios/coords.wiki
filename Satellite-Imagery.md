@@ -61,10 +61,16 @@
 
 * [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
 
-## Articles & Resources
+## Articles, Resources & Learning
+* [EOSC 582: Satellite Remote Sensing](https://clouds.eos.ubc.ca/~phil/courses/eosc582/syllabus.html) - University of British Columbia remote sensing course by Philip Austin.
+    * [Github Repo for EOSC 582](https://github.com/phaustin/e582/tree/master/)
+* [A Gentle Introduction to GDAL](https://medium.com/planet-stories/a-gentle-introduction-to-gdal-part-1-a3253eb96082) - Intro to GDAL by Robert Simmon
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
-* [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
+* [Making Sense of Satellite Data, An Open Source Workflow](https://medium.com/@robsimmon/making-sense-of-satellite-data-an-open-source-workflow-accessing-data-8f7f3c30f151) - Series by Robert Simmon
 * [Python From Space](https://github.com/kscottz/PythonFromSpace) - Jupyter Notebook on accessing Planet satellite imagery
+* [How To Make a True-Color Landsat 8 Image](https://earthobservatory.nasa.gov/blogs/elegantfigures/2013/10/22/how-to-make-a-true-color-landsat-8-image/) - NASA Earth Observatory article by Robert Simmon
+
+* [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
 
 ## Misc
 * [TermTrack](https://github.com/trehn/termtrack) - Track orbiting objects (such as the International Space Station) in your terminal!
