@@ -15,6 +15,8 @@
 
 * [NASA Visible Earth](https://visibleearth.nasa.gov/) - A catalog of NASA images and animations of our home planet
 
+* [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
+
 ### Guides and other aggregations
 * [Acquiring satellite data¶](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
@@ -23,14 +25,12 @@
 
 ### Landsat
 * Data
- * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
- * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
- * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
- * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
- * Articles & Resources
+  * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
+  * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
+  * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
+  * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
+* Articles & Resources
   * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
-
-* [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
 ### Sentinel
 
