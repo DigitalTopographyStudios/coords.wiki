@@ -18,6 +18,8 @@
 * [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
 ### Guides and other aggregations
+
+* [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
 * [Acquiring satellite data](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
 
@@ -82,8 +84,6 @@
 ## Aggregations
 
 * [Github Topic Satellite Imagery](https://github.com/topics/satellite-imagery)
-
-* [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
 
 ## Articles, Resources & Learning
 * [EOSC 582: Satellite Remote Sensing](https://clouds.eos.ubc.ca/~phil/courses/eosc582/syllabus.html) - University of British Columbia remote sensing course by Philip Austin.
