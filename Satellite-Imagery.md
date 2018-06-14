@@ -1,24 +1,33 @@
 
 ## Open Data
+### Commercial Open Datasets
 * [Planet](https://planet.com)
   * [Planet Explorer](https://www.planet.com/products/explorer/)
   * [Open California](https://www.planet.com/products/open-california)
   * [Education and Research](https://www.planet.com/products/education-and-research/)
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
-* [Radient.Earth](https://radiant.earth/) - Open geospatial data for positive global impact, and improved decision-making
 * [Satellogic Open Impact](https://github.com/satellogic/open-impact) - Repository to quickstart impact work with Satellogic [hyperspectral] data 
-    * [Telluric Explorer](https://telluric.satellogic.com)
-
-* [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
+    * [Telluric Explorer](https://telluric.satellogic.com) 
+ 
+### Source Portals
 
 * [NASA WorldView](https://worldview.earthdata.nasa.gov) - App from NASA's EOSDIS provides the capability to interactively browse over 600 global, full-resolution satellite imagery layers and then download the underlying data. 
 
 * [NASA Visible Earth](https://visibleearth.nasa.gov/) - A catalog of NASA images and animations of our home planet
 
+### Guides and other aggregations
+    * [Acquiring satellite data¶](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
+    * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
+
+
 ## Sensors
+    * [NASA Laadsweb](https://ladsweb.nascom.nasa.gov/)
+    * [Cloudsat](http://www.cloudsat.cira.colostate.edu/quicklooks)
+    * [CALIPSO Data and Information](https://eosweb.larc.nasa.gov/project/calipso/calipso_table) - Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations
 
 ### Landsat
   * Data
+    * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
     * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
     * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
     * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
@@ -30,6 +39,21 @@
 ### Sentinel
 
 * [Sentinel Hub](https://www.sentinel-hub.com/) - Sentinel satellite imagery distribution service based on [Sinergise's](http://www.sinergise.com/) cloud GIS platform [Geopedia ](http://www.geopedia.world/)
+
+### Modis
+* [Ocean color](http://oceancolor.gsfc.nasa.gov)
+* [Modis level 1b](http://ladsweb.nascom.nasa.gov)
+* [Modis SST](http://modis.gsfc.nasa.gov/data/dataprod/dataproducts.php?MOD_NUMBER-28)
+* [Modis level 2: cloud products](http://modis-atmos.gsfc.nasa.gov/MOD06_L2/index.html)
+* [Modis level 3: Atmosphere](http://modis-atmos.gsfc.nasa.gov/MOD08_D3/)
+* [Modis land](https://modis-land.gsfc.nasa.gov/temp.html)
+
+### Other Sensors/Missions
+* [Global precipitation measurement mission](https://pmm.nasa.gov/index.php?q=data-access/downloads/gpm)
+* [NASA Surface radiation balance](http://eosweb.larc.nasa.gov/project/srb/table_srb.html)
+* [CERES EBAF - Earth radiation budget](http://ceres.larc.nasa.gov/products.php?product-EBAF-TOA)
+* [NSIDC - National Snow and Ice Data Center](http://nsidc.org/)
+* [Microwave remote sensing](http://www.ssmi.com/)
 
 ## Journalism & Activism
 * [SkyTruth](https://www.skytruth.org/)
