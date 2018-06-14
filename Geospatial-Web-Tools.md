@@ -9,6 +9,10 @@
 * [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
 * [cog-explorer](https://geotiffjs.github.io/cog-explorer) - Visually inspect individual Cloud Optimized GeoTIFFs (COGs) in the browser.
 
+* [Kepler.gl](https://uber.github.io/kepler.gl/#/) - Kepler.gl is a powerful open source geospatial analysis tool made by Uber for large-scale data sets.
+    * [Kepler.gl Github](https://github.com/uber/kepler.gl)
+* [Mapbox Studio](https://www.mapbox.com/mapbox-studio/) - Design custom maps that fit seamlessly in your application.
+
 * [MapShaper](mapshaper.org)
 * [Mapzen Who's on First Spelunker](https://whosonfirst.mapzen.com/spelunker/)
 
