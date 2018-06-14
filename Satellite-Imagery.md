@@ -27,10 +27,11 @@
 * Data
   * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
   * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
-  * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
   * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
 * Articles & Resources
+  * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
   * [Processing Landsat 8 Imagery](https://tilemill-project.github.io/tilemill/docs/guides/landsat-8-imagery/) - Article from [TileMill](https://tilemill-project.github.io/tilemill/) Docs
+  * [How To Make a True-Color Landsat 8 Image](https://earthobservatory.nasa.gov/blogs/elegantfigures/2013/10/22/how-to-make-a-true-color-landsat-8-image/) - NASA Earth Observatory article by Robert Simmon
 
 ### Sentinel
 
@@ -91,7 +92,6 @@
 * [A hands-on guide to color correction](https://www.planet.com/pulse/color-correction/) - [Planet](https://www.planet.com/pulse) blog article by Robert Simmon
 * [Making Sense of Satellite Data, An Open Source Workflow](https://medium.com/@robsimmon/making-sense-of-satellite-data-an-open-source-workflow-accessing-data-8f7f3c30f151) - Series by Robert Simmon
 * [Python From Space](https://github.com/kscottz/PythonFromSpace) - Jupyter Notebook on accessing Planet satellite imagery
-* [How To Make a True-Color Landsat 8 Image](https://earthobservatory.nasa.gov/blogs/elegantfigures/2013/10/22/how-to-make-a-true-color-landsat-8-image/) - NASA Earth Observatory article by Robert Simmon
 
 * [satellite-imagery topic on Github](https://github.com/topics/satellite-imagery?l=python) - Python satellite imagery topic on Github
 
