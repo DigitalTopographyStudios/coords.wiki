@@ -1,10 +1,13 @@
 ## Tiff - Tagged Image File Format
 
-### GeoTiff
-  * [GeoTIFF.io](https://geotiff.io/) - Website for viewing GeoTIFF's in the browser
-    * [georaster](https://github.com/GeoTIFF/georaster) - Wrapper around Georeferenced Rasters like GeoTIFF, NetCDF, JPG, and PNG that provides a standard interface
-    * [geoblaze](https://github.com/GeoTIFF/geoblaze) - blazing fast javascript raster processing engine
+### GeoTiff    
   * [geotiff.js](https://github.com/constantinius/geotiff.js) - Read (geospatial) metadata and raw array data from a wide variety of different (Geo)TIFF files types.
+       * [geotiff.js - website](https://geotiffjs.github.io/) - Check out GeoTIFFs in your browser!
+       * [GeoTIFF.io](https://geotiff.io/) - Website for viewing GeoTIFF's in the browser
+       * [geoblaze](https://github.com/GeoTIFF/geoblaze) - blazing fast javascript raster processing engine
+       * [COG-Explorer](https://geotiffjs.github.io/cog-explorer/) - Cloud Optimized Geotiff in-browser viewer
+  * [georaster](https://github.com/GeoTIFF/georaster) - Wrapper around Georeferenced Rasters like GeoTIFF, NetCDF, JPG, and PNG that provides a standard interface 
+  * [Cloud Optimized GeoTIFF](http://www.cogeo.org/) - An imagery format for cloud-native geospatial processing
   * [Geotiff-canvas](https://github.com/yugniro/geotiff-canvas) - OpenLayers (4) library for real-time drawing of .tif (.tiff) images from qgis/arcgis/etc raster layer export on web map. 
 
 ### General .tiff  
