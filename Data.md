@@ -30,6 +30,8 @@
 
 * [Transitland](https://transit.land/) - A COMMUNITY-EDITED DATA SERVICE AGGREGATING TRANSIT NETWORKS ACROSS METROPOLITAN AND RURAL AREAS AROUND THE WORLD.
 
+* [EVAPORATIVE STRESS INDEX](http://catalogue.servirglobal.net/Product?product_id=198) - NASA and Servir Global dataset reveals regions of drought where vegetation is stressed due to lack of water
+
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
