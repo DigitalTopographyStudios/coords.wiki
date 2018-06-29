@@ -1,33 +1,33 @@
 # Web Mapping Libraries
 
-* [Leaflet](http://leafletjs.com/) - JavaScript library for interactive maps
+* [LeafletJS](http://leafletjs.com/) - JavaScript library for interactive maps
     * Plugins
         * [georaster-layer-for-leaflet](https://github.com/GeoTIFF/georaster-layer-for-leaflet)
         * [leaflet-geotiff](https://github.com/stuartmatthews/leaflet-geotiff) - A LeafletJS plugin for displaying geoTIFF raster data.
-
 * [MapboxGL](https://www.mapbox.com/mapbox-gl-js)
-  * [awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - Vector Tiles resources from [Mapbox](https://mapbox.com)
-* Tangram - [Mapzen](http://mapzen.com)'s interactive mapping library
+* [Tangram](https://github.com/tangrams/tangram) - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
   * [awesome-openlayers](https://github.com/webgeodatavore/awesome-openlayers) - "Awesome" OpenLayers resources from [webgeodatavore](https://github.com/webgeodatavore)
-* D3 Geo
+* [D3 Geo](https://github.com/d3/d3-geo)
 
-* Carto
-* Google Maps
-* MapQuest
-* jHere
+* [CartoJs](https://carto.com/developers/carto-js/) - JavaScript library that interacts with different [CARTO](https://carto.com) APIs. It is part of the CARTO Engine ecosystem.
+* [Google Maps Platform - Maps](https://cloud.google.com/maps-platform/maps/) - Customized, static and dynamic maps, Street View imagery, and 360° views.
+* [MapQuestJS](https://developer.mapquest.com/documentation/mapquest-js) - JavaScript library for interactive maps, geocoding, directions, and traffic. MapQuest.js is powered by the MapQuest APIs and integrates with [LeafletJS](http://leafletjs.com/)
+* [HERE Maps Javascript API](https://developer.here.com/develop/javascript-api) - Integrate interactive maps and advanced HERE features into your applications
 
-* Kartograph
+* [Kartograph](https://kartograph.org/) - Simple and lightweight framework for building interactive map applications
+    * [Kartograph.py](https://github.com/kartograph/kartograph.py) - A powerful Python library for generating beautiful, Illustrator-friendly SVG maps.
+    * [Kartograph.js](https://github.com/kartograph/kartograph.js) - A JavaScript library for creating interactive maps based on Kartograph.py SVG maps.
 * [Modest Maps](http://modestmaps.com/)
 * [Polymaps](http://polymaps.org/) - Polymaps is a free JavaScript library for making dynamic, interactive maps in modern web browsers.
-
+* [KothicJS](https://github.com/kothic/kothic-js)
+* [jHere](https://github.com/mmarcon/jhere) - Simple but powerful map API in the form of a jQuery (or Zepto.JS) plugin.
 * [mapscii](https://github.com/rastapasta/mapscii) - Vector powered ascii web Maps in your terminal
 
-* [KothicJS](https://github.com/kothic/kothic-js)
 
 * [elasticterrain](http://elasticterrain.xyz) - Brief ephemeral animations shear the terrain and use motion to enhance depth perception. 
 
-* [SMALLWORLD.JS](http://mikefowler.me/smallworld.js/) - utility for generating map overviews using GeoJSON and HTML Canvas
+* [SMALLWORLD.JS](http://mikefowler.me/smallworld.js/) - Utility for generating map overviews using GeoJSON and HTML Canvas
 
 * [flutter_map](https://github.com/apptreesoftware/flutter_map) - A [Flutter](https://flutter.io/) implementation of leaflet.
 
@@ -49,10 +49,12 @@
 * [TileStrata](https://github.com/naturalatlas/tilestrata) - Pluggable "slippy map" tile server that emphasizes code-as-configuration built with Node.js
 * [tileserver-php](https://github.com/klokantech/tileserver-php) - [MapTiler](https://www.maptiler.com/) and MBTiles maps via WMTS for PHP. 
 
-##### Vector Tiles
+#### Vector Tiles
 * [Node.js tile server](https://github.com/victorparmar/tile-server) - Basic implementation of a node.js based vector tile server with data being served out of a postgis db
 * [Tegola](http://tegola.io/) - An open source vector tile server written in Go
-* [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - 
+* [mapbox/tippecanoe](https://github.com/mapbox/tippecanoe) - Build vector tilesets from large collections of GeoJSON features.
+* [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - Awesome list of implementations of the Mapbox Vector Tile specification
+
 
 #### Tile sets
 
@@ -69,7 +71,6 @@
 * [MapTiler](https://www.maptiler.com/) - Prepare and publish your own zoomable maps
 * [Maperitive](http://maperitive.net/) - Desktop application for drawing maps based on OpenStreetMap and GPS data. 
 * [TileCloud](https://github.com/camptocamp/tilecloud) - A powerful utility for generating, managing, transforming, and visualizing map tiles in multiple formats.
-
 * [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
 * [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
 * [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
