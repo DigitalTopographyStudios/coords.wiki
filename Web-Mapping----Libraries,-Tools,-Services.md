@@ -53,6 +53,7 @@
 * [Node.js tile server](https://github.com/victorparmar/tile-server) - Basic implementation of a node.js based vector tile server with data being served out of a postgis db
 * [Tegola](http://tegola.io/) - An open source vector tile server written in Go
 * [mapbox/tippecanoe](https://github.com/mapbox/tippecanoe) - Build vector tilesets from large collections of GeoJSON features.
+* [PostGIS - ST_AsMVT](https://postgis.net/docs/ST_AsMVT.html) - Return a Mapbox Vector Tile representation of a set of rows corresponding to a Layer in [PostGIS](https://postgis.net/)
 * [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - Awesome list of implementations of the Mapbox Vector Tile specification
 
 
