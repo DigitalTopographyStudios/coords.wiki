@@ -31,26 +31,30 @@
 
 * [flutter_map](https://github.com/apptreesoftware/flutter_map) - A [Flutter](https://flutter.io/) implementation of leaflet.
 
-## Map Servers
-
-* [TileServer GL](https://github.com/klokantech/tileserver-gl) - Vector and raster maps with GL styles. Server side rendering by Mapbox GL Native. Map tile server for Mapbox GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
-* [kartotherian](https://github.com/kartotherian/kartotherian) - Maps Tile service for [Wikipedia Maps](https://www.mediawiki.org/wiki/Maps)
-* [TileStrata](https://github.com/naturalatlas/tilestrata) - Pluggable "slippy map" tile server that emphasizes code-as-configuration built with Node.js
-* [Node.js tile server](https://github.com/victorparmar/tile-server) - Basic implementation of a node.js based vector tile server with data being served out of a postgis db
-
-
-
-
 ## Tools
 
 ### GeoJSON
 * [tmcw/awesome-geojson](https://project-awesome.org/tmcw/awesome-geojson) - GeoJSON utilities that will make your life easier.
 
-## Web Tiles
+
+### Web Tiles
 
 * [List of OSM-based services](http://wiki.openstreetmap.org/wiki/List_of_OSM-based_services)
 
-### Tile sets
+
+#### Tile Servers
+
+* [TileServer GL](https://github.com/klokantech/tileserver-gl) - Vector and raster maps with GL styles. Server side rendering by Mapbox GL Native. Map tile server for Mapbox GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
+* [kartotherian](https://github.com/kartotherian/kartotherian) - Maps Tile service for [Wikipedia Maps](https://www.mediawiki.org/wiki/Maps)
+* [TileStrata](https://github.com/naturalatlas/tilestrata) - Pluggable "slippy map" tile server that emphasizes code-as-configuration built with Node.js
+* [tileserver-php](https://github.com/klokantech/tileserver-php) - [MapTiler](https://www.maptiler.com/) and MBTiles maps via WMTS for PHP. 
+
+##### Vector Tiles
+* [Node.js tile server](https://github.com/victorparmar/tile-server) - Basic implementation of a node.js based vector tile server with data being served out of a postgis db
+* [Tegola](http://tegola.io/) - An open source vector tile server written in Go
+* [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - 
+
+#### Tile sets
 
 * [Tile servers](http://wiki.openstreetmap.org/wiki/Tile_servers) - List of tile servers from OSM
 * [OpenMapTiles.org](https://openmaptiles.org/) - Open-source maps made for self-hosting
@@ -58,13 +62,10 @@
 * [OpenTopoMap](https://www.opentopomap.org) - Topographic map generated from the data in the OpenStreetMap and SRTM elevation data
 
 
-### Tools
+#### Tools
 * [marblecutter](https://github.com/mojodna/marblecutter) - Standalone Python / Flask and Lambda-based dynamic tiler for S3-hosted GeoTIFFs.
 * [Rio-tiler](https://github.com/mapbox/rio-tiler) - Rasterio plugin to serve Mercator tiles from landsat, sentinel or other AWS hosted raster, from Mapbox
 * [landsat-tiler](https://github.com/mapbox/landsat-tiler) - Create a highly customizable serverless tile server for Amazon's Landsat Public Dataset. This project is based on rio-tiler python library.
-
-* [tileserver-php](https://github.com/klokantech/tileserver-php) - [MapTiler](https://www.maptiler.com/) and MBTiles maps via WMTS for PHP. 
-
 * [MapTiler](https://www.maptiler.com/) - Prepare and publish your own zoomable maps
 * [Maperitive](http://maperitive.net/) - Desktop application for drawing maps based on OpenStreetMap and GPS data. 
 * [TileCloud](https://github.com/camptocamp/tilecloud) - A powerful utility for generating, managing, transforming, and visualizing map tiles in multiple formats.
