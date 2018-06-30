@@ -22,7 +22,7 @@
 * [geOrchestra](http://www.georchestra.org/) - geOrchestra is a free, modular and interoperable Spatial Data Infrastructure software born
 * [MapFish](http://www.mapfish.org/) - Framework for building rich web-mapping applications.
 * [GeoExt 3](https://geoext.github.io/geoext3/) - JavaScript Toolkit for Rich Web Mapping Applications
-
+* [Places!](http://bgrsquared.com/places/) - Find geospatial patterns in place names.
 
 
 ## Web Map Services
