@@ -14,8 +14,6 @@
 
 * [NextGIS](http://nextgis.com) - Browser based GIS service.
 
-* [Datamaps.co](https://datamaps.co/) - A free and simple platform for creating visualizations with data maps. It allows you to upload CSV file with region data, and fully customize your map's appearance. Your map chart can be saved as PNG or SVG.
-
 ## Open Source
 * [Geonode](http://geonode.org)
      * [Cartoview](http://www.cartologic.com/cartoview) - "Cartoview extends the popular GeoNode SDI to provide the ability to create, share, and visualize GIS Web Mapping Applications very easily and very quickly from the browser without programming."
