@@ -38,3 +38,4 @@
 * [transitland/mobility-explorer](https://github.com/transitland/mobility-explorer) - Understand transportation networks around the world using Transitland open data and Valhalla routing engine APIs. [mobility-explorer.netlify.com](mobility-explorer.netlify.com)
 
 * [steepless](https://cheeaun.github.io/steepless/) - Visualize elevation changes between two points
+* [Datamaps.co](https://datamaps.co/) - A free and simple platform for creating visualizations with data maps. It allows you to upload CSV file with region data, and fully customize your map's appearance. Your map chart can be saved as PNG or SVG.
