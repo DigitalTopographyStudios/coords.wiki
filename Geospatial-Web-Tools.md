@@ -39,3 +39,4 @@
 
 * [steepless](https://cheeaun.github.io/steepless/) - Visualize elevation changes between two points
 * [Datamaps.co](https://datamaps.co/) - A free and simple platform for creating visualizations with data maps. It allows you to upload CSV file with region data, and fully customize your map's appearance. Your map chart can be saved as PNG or SVG.
+* [SHIFTED MAPS](http://shifted-maps.com) - Visualizes personal movement data showing visited places and their connections. 
