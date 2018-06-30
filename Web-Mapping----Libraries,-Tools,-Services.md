@@ -55,6 +55,7 @@
 * [mapbox/tippecanoe](https://github.com/mapbox/tippecanoe) - Build vector tilesets from large collections of GeoJSON features.
 * [PostGIS - ST_AsMVT](https://postgis.net/docs/ST_AsMVT.html) - Return a Mapbox Vector Tile representation of a set of rows corresponding to a Layer in [PostGIS](https://postgis.net/)
     * [openmaptiles/postserve)](https://github.com/openmaptiles/postserve) - Use the ST_AsMVT function to render tiles directly in Postgres
+* [Hoverboard](https://github.com/madd512/hoverboard) - Render vector tiles on canvas with leaflet.
 * [mapbox/awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) - Awesome list of implementations of the Mapbox Vector Tile specification
 
 
