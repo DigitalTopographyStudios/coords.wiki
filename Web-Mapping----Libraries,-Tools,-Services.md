@@ -7,6 +7,7 @@
 * [MapboxGL](https://www.mapbox.com/mapbox-gl-js)
 * [Tangram](https://github.com/tangrams/tangram) - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
+  * [ol-ext](https://viglino.github.io/ol-ext/)
   * [awesome-openlayers](https://github.com/webgeodatavore/awesome-openlayers) - "Awesome" OpenLayers resources from [webgeodatavore](https://github.com/webgeodatavore)
   * Books
       * [Mastering OpenLayers 3](https://www.packtpub.com/web-development/mastering-openlayers-3) - Book by Gábor Farkas
