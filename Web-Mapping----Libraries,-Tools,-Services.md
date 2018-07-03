@@ -8,6 +8,9 @@
 * [Tangram](https://github.com/tangrams/tangram) - [Mapzen](http://mapzen.com)'s interactive mapping library
 * [OpenLayers](https://openlayers.org/)
   * [awesome-openlayers](https://github.com/webgeodatavore/awesome-openlayers) - "Awesome" OpenLayers resources from [webgeodatavore](https://github.com/webgeodatavore)
+  * Books
+      * [Mastering OpenLayers 3](https://www.packtpub.com/web-development/mastering-openlayers-3) - Book by Gábor Farkas
+          * [GaborFarkas/mastering_openlayers3](https://github.com/GaborFarkas/mastering_openlayers3) - Examples from [Mastering OpenLayers 3](https://www.packtpub.com/web-development/mastering-openlayers-3)
 * [D3 Geo](https://github.com/d3/d3-geo)
 
 * [CartoJs](https://carto.com/developers/carto-js/) - JavaScript library that interacts with different [CARTO](https://carto.com) APIs. It is part of the CARTO Engine ecosystem.
