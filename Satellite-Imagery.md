@@ -108,3 +108,7 @@
 
 ## Machine Learning
 * [Robosat](https://github.com/mapbox/robosat) - Mapbox Satellite imagery deep learning framework
+* [SkyNet-train](https://github.com/developmentseed/skynet-train) - Training and test the SegNet neural network on satellite imagery by [DevelopmentSeed](https://developmentseed.org)
+
+  * [skynet-scrub](https://github.com/developmentseed/skynet-scrub) - GUI for editing machine learning outputs
+        * [skynet-scrub-server](https://github.com/developmentseed/skynet-scrub-server) - Backing store for developmentseed/skynet-scrub
