@@ -6,6 +6,8 @@
 * [OpenAddresses](https://openaddresses.io/) - The free and open global address collection
 
 ## Tools
+* [OSRM](http://project-osrm.org/) - Open Source Routing Machine: Modern C++ routing engine for shortest paths in road networks
+* [Rural Accessibility Map](http://ruralaccess.info/) - Allows you to assess the accessibility of rural populations in relation to critical services. Using the Open Source Routing Machine, RAM calculates travel times from population centers to the nearest POI.
 
 * [OMGeocoder](https://github.com/azavea/python-omgeo) - A python geocoding abstraction layer
 
