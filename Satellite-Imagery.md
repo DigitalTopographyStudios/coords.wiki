@@ -8,7 +8,7 @@
 * [Digital Globe Open Data](http://www.digitalglobe.com/opendata)
 * [Satellogic Open Impact](https://github.com/satellogic/open-impact) - Repository to quickstart impact work with Satellogic [hyperspectral] data 
     * [Telluric Explorer](https://telluric.satellogic.com) 
- 
+
 ### Source Portals
 
 * [NASA WorldView](https://worldview.earthdata.nasa.gov) - App from NASA's EOSDIS provides the capability to interactively browse over 600 global, full-resolution satellite imagery layers and then download the underlying data. 
@@ -22,6 +22,11 @@
 * [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
 * [Acquiring satellite data](https://clouds.eos.ubc.ca/~phil/courses/eosc582/satellite.html) - Some links/advice on getting and reading satellite data from Philip Austin's EOSC582 Course.
 * [Python From Space = Data Sources](https://github.com/kscottz/PythonFromSpace/blob/master/data-sources.md) - Sources of public and commercial satellite imagery from Katherine Scott's [Python From Space](https://github.com/kscottz/PythonFromSpace) examples
+
+## Services
+* [Planet](http://planet.com)
+* [DigitalGlobe](http://www.digitalglobe.com/)
+    * [EarthWatch](http://www.digitalglobe.com/products/earthwatch) 
 
 ## Sensors
 
