@@ -19,6 +19,10 @@
 
 * [Geo-Maps](https://github.com/simonepri/geo-maps) - Programmatically extract maps from open databases like OpenStreetMap as GeoJSON
 
+* [gdal.js](https://github.com/ddohler/gdal-js) - Emscripten port of GDAL, an open source X/MIT licensed translator library for raster and vector geospatial data formats.
+
 ## Node
 * [node-gdal](https://github.com/naturalatlas/node-gdal) - Node.js bindings for GDAL 
     * [node-gdal docs](https://naturalatlas.github.io/node-gdal/classes/gdal.html)
+
+* [developmentseed/macrocosm](https://github.com/developmentseed/macrocosm) - A partial port of the Open Street Map Rails API in NodeJS
