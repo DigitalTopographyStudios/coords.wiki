@@ -13,6 +13,7 @@
 * [nextzen](https://www.nextzen.org/) - Long-term support for Mapzen maps, vector & terrain tiles
 
 * [NextGIS](http://nextgis.com) - Browser based GIS service.
+* [EOS PLATFORM](https://eos.com/) - "Earth Observing System" is a cloud-based platform and analytics tool from which images and analyses of satellite and other earth observation data are derived in real time for application in business, science, and public policy.
 
 ## Open Source
 * [Geonode](http://geonode.org)
