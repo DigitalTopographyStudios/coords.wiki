@@ -1,6 +1,7 @@
 # Blogs
 * [Geohipster](http://geohipster.com/)
 * [Geoawesomeness](http://geoawesomeness.com/)
+* [Geodose](http://www.geodose.com/)
 * [Digital Coast GeoZone](https://geozoneblog.wordpress.com/) - NOAA Office for Coastal Management Tech Blog
 
 ## Personal Blogs
