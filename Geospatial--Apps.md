@@ -1,4 +1,4 @@
-* [QGIS](https://qgis.org)
+* [QGIS](https://qgis.org) - A Free and Open Source Geographic Information System
     * [docker-qgis-desktop](https://github.com/kartoza/docker-qgis-desktop) - Run QGIS from Docker
 
 ## Other
