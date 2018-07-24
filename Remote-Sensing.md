@@ -26,3 +26,7 @@
 
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
     * [Monteverdi](https://www.orfeo-toolbox.org/tag/monteverdi/) - GUI for Orfeo Toolbox
+
+## Companies / Organizations
+
+* [EarthCube](https://earthcube.org/) - Community of scientists across all geoscience domains, as well as geoinformatics researchers and data scientists. It is a joint effort between the NSF Directorate for Geosciences and the Division of Advanced Cyberinfrastructure.
