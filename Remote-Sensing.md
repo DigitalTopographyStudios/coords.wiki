@@ -18,6 +18,8 @@
 * [Eagle Science](http://eagle-science.org/) - applied EArth Observation and Geoanalysis of the Living Environment: Courses in applied Remote Sensing
 
 ## Tools
+* [NASA Remote Sensing Toolkit](https://software.nasa.gov/remotesensing/)
+
 * [JEODPP: JRC Earth Observation Data and Processing Platform](https://cidportal.jrc.ec.europa.eu/home/) - The Joint Research Centre Earth Observation Data and Processing Platform (JEODPP) provides petabyte scale storage coupled to high throughput computing capacities to enable and facilitate the production of knowledge within the JRC Knowledge Production Units. The platform is developed in the framework of the JRC Big Data pilot project on Earth Observation and Social Sensing 
 
 * [GEOBIA](http://wiki.ucalgary.ca/page/GEOBIA) - GEO-Object-Based Image Analysis 
