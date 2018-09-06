@@ -1,7 +1,7 @@
 ## Github Awesome Lists
 * [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) - Long list of geospatial tools and resources
 * [lo-ise/awesome-geo](https://github.com/lo-ise/awesome-geo)
-* [sshuair/awesome-gi](https://github.com/sshuair/awesome-gis)
+* [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis)
 * [awesome-projections](https://github.com/webgeodatavore/awesome-projections) - Gather informations related to maps projections from [webgeodatavore](https://github.com/webgeodatavore)
 
 ## General Aggregations
