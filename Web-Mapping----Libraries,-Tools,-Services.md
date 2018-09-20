@@ -72,7 +72,6 @@
 
 
 #### Tools
-* [MapProxy](https://mapproxy.org/) - An open source proxy for geospatial data. It caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
 * [marblecutter](https://github.com/mojodna/marblecutter) - Standalone Python / Flask and Lambda-based dynamic tiler for S3-hosted GeoTIFFs.
 * [Rio-tiler](https://github.com/mapbox/rio-tiler) - Rasterio plugin to serve Mercator tiles from landsat, sentinel or other AWS hosted raster, from Mapbox
 * [landsat-tiler](https://github.com/mapbox/landsat-tiler) - Create a highly customizable serverless tile server for Amazon's Landsat Public Dataset. This project is based on rio-tiler python library.
@@ -81,7 +80,7 @@
 * [TileCloud](https://github.com/camptocamp/tilecloud) - A powerful utility for generating, managing, transforming, and visualizing map tiles in multiple formats.
 * [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
 * [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
-* [MapProxy](https://mapproxy.org/) - Proxy for geospatial data. Caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
+* [MapProxy](https://mapproxy.org/) - An open source proxy for geospatial data. It caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
 
 ### Tile / WMS / downloaders & scrapers
 * [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) - A Leaflet library that downloads map tiles and uses them offline.
