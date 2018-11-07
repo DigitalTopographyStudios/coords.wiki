@@ -21,6 +21,8 @@
 
 * [gdal.js](https://github.com/ddohler/gdal-js) - Emscripten port of GDAL, an open source X/MIT licensed translator library for raster and vector geospatial data formats.
 
+* [bitgeo](https://www.npmjs.com/package/bitgeo) - Transforms any GeoJSON into a data structure that can be efficiently queried to determine (roughly) where data is present or absent.
+
 ## Node
 * [node-gdal](https://github.com/naturalatlas/node-gdal) - Node.js bindings for GDAL 
     * [node-gdal docs](https://naturalatlas.github.io/node-gdal/classes/gdal.html)
