@@ -9,7 +9,7 @@
   * [georaster](https://github.com/GeoTIFF/georaster) - Wrapper around Georeferenced Rasters like GeoTIFF, NetCDF, JPG, and PNG that provides a standard interface 
   * [Cloud Optimized GeoTIFF](http://www.cogeo.org/) - An imagery format for cloud-native geospatial processing
   * [Geotiff-canvas](https://github.com/yugniro/geotiff-canvas) - OpenLayers (4) library for real-time drawing of .tif (.tiff) images from qgis/arcgis/etc raster layer export on web map. 
-
+  * [mapbox/rio-glui](https://github.com/mapbox/rio-glui) - Explore CloudOptimized geotiff on your browser using Mapbox GL JS
 ### General .tiff  
   * [tiff.js](https://github.com/seikichi/tiff.js) - Port of the LibTIFF by compiling the LibTIFF C code with Emscripten.
       * [Displaying TIFF with tiff.js and HTML5 Canvas](https://medium.com/@thad.humphries/displaying-tiff-with-tiff-js-and-html5-canvas-dd02fe9f1a5d) - Article from Thad Humphries
