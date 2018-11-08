@@ -1,3 +1,5 @@
+## GeoJSON
+
 * [geojson.net](https://geojson.net) - Quick, simple tool for creating, viewing, and sharing maps with GeoJSON.
 
 * [GeoJSON.io](http://geojson.io) - Edit geojson in the browser.
@@ -7,6 +9,9 @@
 * [GeoJSON Maps](https://geojson-maps.ash.ms/) - Create simplified GeoJSON regions in the browser
     * [AshKyd/geojson-regions](https://github.com/AshKyd/geojson-regions) 
 
+* [Awesome GeoJSON](https://github.com/tmcw/awesome-geojson) - Awesome list by [@tmcw](https://github.com/tmcw/)
+
+## Other
 
 * [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
 * [cog-explorer](https://geotiffjs.github.io/cog-explorer) - Visually inspect individual Cloud Optimized GeoTIFFs (COGs) in the browser.
