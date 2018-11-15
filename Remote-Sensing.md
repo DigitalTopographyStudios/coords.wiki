@@ -29,6 +29,9 @@
 * [Orfeo ToolBox](https://www.orfeo-toolbox.org/) - Open Source processing of remote sensing images
     * [Monteverdi](https://www.orfeo-toolbox.org/tag/monteverdi/) - GUI for Orfeo Toolbox
 
+* [Jupyter Notebook Data Science Stack](https://github.com/jupyter/docker-stacks/tree/master/datascience-notebook) - Docker Stack for data science
+    * [datascience-rs Docker](https://hub.docker.com/r/petescarth/datascience-rs/) - The Jupyter Datascience Notebook augmented with Spark and selected Python remote sensing packages
+
 ## Companies / Organizations
 
 * [EarthCube](https://earthcube.org/) - Community of scientists across all geoscience domains, as well as geoinformatics researchers and data scientists. It is a joint effort between the NSF Directorate for Geosciences and the Division of Advanced Cyberinfrastructure.
