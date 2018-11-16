@@ -12,6 +12,7 @@
   * Books
       * [Mastering OpenLayers 3](https://www.packtpub.com/web-development/mastering-openlayers-3) - Book by Gábor Farkas
           * [GaborFarkas/mastering_openlayers3](https://github.com/GaborFarkas/mastering_openlayers3) - Examples from [Mastering OpenLayers 3](https://www.packtpub.com/web-development/mastering-openlayers-3)
+   * [ol3-games](https://viglino.github.io/ol3-games/index.html) - Plugins to make games with OpenLayers
 * [D3 Geo](https://github.com/d3/d3-geo)
 
 * [CartoJs](https://carto.com/developers/carto-js/) - JavaScript library that interacts with different [CARTO](https://carto.com) APIs. It is part of the CARTO Engine ecosystem.
