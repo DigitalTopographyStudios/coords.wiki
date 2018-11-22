@@ -65,3 +65,6 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 * [pyorbital](https://pyorbital.readthedocs.io/en/latest/) - compute orbital parameters for satellites from TLE files as well as astronomical parameters of interest for satellite remote sensing. Currently pyorbital only supports low earth orbit satellites.
 
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook
+
+### Aggregations
+* [pyaos](http://pyaos.johnny-lin.com/?page_id=115) - Python Atmospheric and Ocean Sciences packages aggregation
