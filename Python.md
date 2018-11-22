@@ -39,6 +39,13 @@
 
 * [makesurface](https://github.com/mapbox/make-surface) - Raster --> vector surface creation tools in python from Mapbox
 
+
+* [PyTroll](https://pytroll.github.io/) - Modular, free and open source python framework for the processing of earth observation satellite data
+   * [Satpy](http://satpy.readthedocs.org/) - python library for reading and manipulating meteorological remote sensing data and writing it to various image and data file formats. SatPy comes with the ability to make various RGB composites directly from satellite instrument channel data or higher level processing output. 
+   * [PySpectral](https://pyspectral.readthedocs.io) - read and manipulate satellite sensor spectral responses and solar irradiance spectra
+   * [Pyresample](https://pyresample.readthedocs.io/) - Python package for resampling (reprojection) of earth observing satellite data. Pyresample handles both resampling of gridded data (e.g. geostationary satellites) and swath data (polar orbiting satellites). Pyresample can use multiple processor cores for resampling. Pyresample supports masked arrays.
+   * [trollimage](https://trollimage.readthedocs.io) - Imaging package for pytroll packages like SatPy.
+
 * [python-awips](http://python-awips.readthedocs.io) - Python AWIPS Data Access Framework: AWIPS is a weather display and analysis package developed by the National Weather Service for operational forecasting.
 
 * [Jupyter Notebook](https://jupyter.org/)
