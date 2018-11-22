@@ -60,6 +60,8 @@
 * [JupyterLab Renderers - geojson-extension](https://github.com/jupyterlab/jupyter-
 renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for rendering GeoJSON
 
+* [geonum](https://github.com/jgliss/geonum) - Geographical calculations in three dimensions and includes interfaces for accessing and processing of topographic data.
+
 * [pyorbital](https://pyorbital.readthedocs.io/en/latest/) - compute orbital parameters for satellites from TLE files as well as astronomical parameters of interest for satellite remote sensing. Currently pyorbital only supports low earth orbit satellites.
 
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook
