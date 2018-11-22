@@ -86,6 +86,10 @@
 
 * [python-sgp4](https://github.com/brandon-rhodes/python-sgp4) - Python implementation of most recent version of the SGP4 satellite tracking algorithm.
 
+* [CSPP - Community Satellite Processing Package](http://cimss.ssec.wisc.edu/cspp/) - The Community Satellite Processing Package (CSPP) supports the Direct Broadcast (DB) meteorological and environmental satellite community through the packaging and distribution of open source science software. CSPP supports DB users of both polar orbiting and geostationary satellite data processing and regional real-time applications through distribution of free open source software, and through training in local product applications.  
+
+* [SIFT - Satellite Information Familiarization Tool](https://sift.ssec.wisc.edu) - A meteorological satellite imagery visualization software application with a graphical user interface designed at the University of Wisconsin Space Science and Engineering Center (SSEC) to run on mid-range consumer grade computers and notebooks. Built on Python, SIFT runs on Windows, Mac, and some Linux operating systems. 
+
 ## Aggregations
 
 * [Github Topic Satellite Imagery](https://github.com/topics/satellite-imagery)
