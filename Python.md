@@ -35,6 +35,8 @@
 * [Folium](https://python-visualization.github.io/folium/) - Leaflet.js maps for Python
     * [Folium Github](https://github.com/python-visualization/folium) 
 
+* [verde](https://www.fatiando.org/verde/) - Python library for processing spatial data (bathymetry, geophysics surveys, etc) and interpolating it on regular grids.
+
 * [makesurface](https://github.com/mapbox/make-surface) - Raster --> vector surface creation tools in python from Mapbox
 
 * [python-awips](http://python-awips.readthedocs.io) - Python AWIPS Data Access Framework: AWIPS is a weather display and analysis package developed by the National Weather Service for operational forecasting.
