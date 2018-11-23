@@ -50,5 +50,6 @@
 
 * [Cloud Optimized GeoTIFF](http://www.cogeo.org/) - An imagery format for cloud-native geospatial processing
    * [Cloud Optimized GeoTIFF Validator](http://cog-validate.radiant.earth/html) - Service enabling you to check that a GeoTIFF file follows the specification of Cloud Optimized GeoTIFF. Hosted by [Radient.Earth](https://radiant.earth/)
+   * [COG observable](https://beta.observablehq.com/@tmcw/cloud-optimized-geotiffs)
 
 * [frictionlessdata](https://frictionlessdata.io/) - Frictionless Data shortens the path from data to insight with a collection of specifications and software for the publication, transport, and consumption of data. 
