@@ -37,6 +37,7 @@
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
 * [OSM QA TILES](https://osmlab.github.io/osm-qa-tiles/) - OpenStreetMap data as Mapbox Vector Tiles in an MBTiles file for data analysis.
+* [OSMesa](https://github.com/azavea/osmesa) - A collection of tools for working with OpenStreetMap (OSM). It is built to enable large scale batch analytic jobs to run on the latest OSM data, as well as streaming jobs which operate on updated with minutely replication files.
 
 ### OSM Aggregations
 * [javnik36/awesome-osm](https://github.com/javnik36/awesome-osm) - List of all osm related awesomeness.
