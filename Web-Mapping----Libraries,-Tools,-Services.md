@@ -65,7 +65,8 @@
 * [mapbox/tilelive](https://github.com/mapbox/tilelive) - Fast interface to tiles with pluggable backends
 * [tilescraping](https://github.com/JasonSanford/tilescraping) - A guide for scraping map tiles on the web. The scripts use tl, a command line utility for tilelive.
 * [tl](https://github.com/mojodna/tl) - A command line alternative to tilelive that supports streaming copies and static image rendering.
-* [tapalcatl](https://github.com/tilezen/tapalcatl) - A "metatile server", which takes requests for a specific single format and tile coordinate and makes a request upstream for a "metatile" or bundle of tiles which contains the tile originally requested.
+* [tilezen](https://github.com/tilezen) - Open source tiles and libraries, sponsored by Mapzen
+    * [tapalcatl](https://github.com/tilezen/tapalcatl) - A "metatile server", which takes requests for a specific single format and tile coordinate and makes a request upstream for a "metatile" or bundle of tiles which contains the tile originally requested.
 
 #### Tile sets
 
