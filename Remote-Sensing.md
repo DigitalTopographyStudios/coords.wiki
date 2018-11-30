@@ -17,6 +17,8 @@
 
 * [Eagle Science](http://eagle-science.org/) - applied EArth Observation and Geoanalysis of the Living Environment: Courses in applied Remote Sensing
 
+* [Introduction to NetCDF](https://github.com/jsignell/intro-to-netcdf) - An introduction to netcdf files in R, python, and matlab
+
 ## Tools
 * [NASA Remote Sensing Toolkit](https://software.nasa.gov/remotesensing/)
 
