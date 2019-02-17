@@ -36,6 +36,8 @@
 
 * [flutter_map](https://github.com/apptreesoftware/flutter_map) - A [Flutter](https://flutter.io/) implementation of leaflet.
 
+* [Mappa.js](https://mappa.js.org/) - A library to facilitate work between the canvas element and existing map libraries and APIs. It provides a set of tools for working with static maps, interactive tile maps and geo-data among other tools useful when building geolocation-based visual representations.
+
 ## Tools
 
 ### GeoJSON
