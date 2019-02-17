@@ -9,6 +9,8 @@
 
 * [Raster Foundry](https://www.rasterfoundry.com/)
 
+* [GeoSpock](https://geospock.com/) - GeoSpock’s product suite enables hyper-efficient data analytics and visualization of spatial and temporal data, at incredible scale. It does this using infin8, a cutting-edge data indexing solution, that connects seamlessly into illumin8, an extreme-scale data visualization tool and extrapol8, for custom querying of datasets.
+
 * [geocode.earth](https://geocode.earth/) - Post Mapzen replacement for any Pelias-based geocoder.
 * [nextzen](https://www.nextzen.org/) - Long-term support for Mapzen maps, vector & terrain tiles
 
