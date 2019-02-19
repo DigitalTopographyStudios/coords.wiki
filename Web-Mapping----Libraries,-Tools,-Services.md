@@ -38,6 +38,8 @@
 
 * [Mappa.js](https://mappa.js.org/) - A library to facilitate work between the canvas element and existing map libraries and APIs. It provides a set of tools for working with static maps, interactive tile maps and geo-data among other tools useful when building geolocation-based visual representations.
 
+* [Stickymap](https://github.com/tschaub/stickymap) - Sticky maps are maps that are not slippy maps. Meaning, if you want to use tiles or imagery that are typically rendered in a slippy map, but you don't need users to be able to interact with the rendered map, create a sticky map.
+
 ## Tools
 
 ### GeoJSON
