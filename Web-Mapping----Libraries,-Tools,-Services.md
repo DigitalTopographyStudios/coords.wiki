@@ -38,7 +38,19 @@
 
 * [Mappa.js](https://mappa.js.org/) - A library to facilitate work between the canvas element and existing map libraries and APIs. It provides a set of tools for working with static maps, interactive tile maps and geo-data among other tools useful when building geolocation-based visual representations.
 
-* [Stickymap](https://github.com/tschaub/stickymap) - Sticky maps are maps that are not slippy maps. Meaning, if you want to use tiles or imagery that are typically rendered in a slippy map, but you don't need users to be able to interact with the rendered map, create a sticky map.
+### Static Maps
+
+* [Stickymap](https://github.com/tschaub/stickymap) - Sticky maps are maps that are not slippy maps. Meaning, if you want to use tiles or imagery that are typically rendered in a slippy map, but you don't need users to be able to interact with the rendered map, create a sticky map. Uses OpenLayers.
+
+* [static-map](https://github.com/rzoller/static-map) - Render map tiles in a canvas, given a slippy map tile URL.
+
+* [tiny-map](https://github.com/2gis/tiny-map) - A tiny script for displaying a static map with tiles
+
+* [StaticMaps](https://github.com/StephanGeorg/staticmaps) - A node.js library for creating map images with polylines, polygons and markers.
+
+* [mapbox_static_helper](https://github.com/JuanIrache/mapbox_static_helper) - Provides urls and pixel positions for loading MapBox's static (square) tiles and create a bigger image
+
+
 
 ## Tools
 
