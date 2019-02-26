@@ -90,6 +90,9 @@
 
 * [SIFT - Satellite Information Familiarization Tool](https://sift.ssec.wisc.edu) - A meteorological satellite imagery visualization software application with a graphical user interface designed at the University of Wisconsin Space Science and Engineering Center (SSEC) to run on mid-range consumer grade computers and notebooks. Built on Python, SIFT runs on Windows, Mac, and some Linux operating systems. 
 
+* [MapKitter](https://publiclab.org/wiki/mapknitter) - FOSS tool for combining and positioning images in geographic space into a composite image map
+* [MapMill](https://mapmill.org/) - Share and sort aerial photos collaboratively
+
 ## Aggregations
 
 * [Github Topic Satellite Imagery](https://github.com/topics/satellite-imagery)
