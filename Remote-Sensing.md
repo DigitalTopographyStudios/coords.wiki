@@ -34,6 +34,8 @@
 * [Jupyter Notebook Data Science Stack](https://github.com/jupyter/docker-stacks/tree/master/datascience-notebook) - Docker Stack for data science
     * [datascience-rs Docker](https://hub.docker.com/r/petescarth/datascience-rs/) - The Jupyter Datascience Notebook augmented with Spark and selected Python remote sensing packages
 
+* [Climate Engine](https://climateengine.org/) - Analyze and interact with climate and earth observations for decision support related to drought, water use, agricultural, wildfire, and ecology
+
 ## Companies / Organizations
 
 * [EarthCube](https://earthcube.org/) - Community of scientists across all geoscience domains, as well as geoinformatics researchers and data scientists. It is a joint effort between the NSF Directorate for Geosciences and the Division of Advanced Cyberinfrastructure.
