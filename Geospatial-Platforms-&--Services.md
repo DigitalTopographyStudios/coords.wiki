@@ -16,7 +16,7 @@
 
 * [NextGIS](http://nextgis.com) - Browser based GIS service.
 * [EOS PLATFORM](https://eos.com/) - "Earth Observing System" is a cloud-based platform and analytics tool from which images and analyses of satellite and other earth observation data are derived in real time for application in business, science, and public policy.
-
+* [Mapfit](https://www.mapfit.com/) - High accuracy geocoding service
 ## Open Source
 * [Geonode](http://geonode.org)
      * [Cartoview](http://www.cartologic.com/cartoview) - "Cartoview extends the popular GeoNode SDI to provide the ability to create, share, and visualize GIS Web Mapping Applications very easily and very quickly from the browser without programming."
