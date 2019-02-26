@@ -83,6 +83,9 @@
 * [tl](https://github.com/mojodna/tl) - A command line alternative to tilelive that supports streaming copies and static image rendering.
 * [tilezen](https://github.com/tilezen) - Open source tiles and libraries, sponsored by Mapzen
     * [tapalcatl](https://github.com/tilezen/tapalcatl) - A "metatile server", which takes requests for a specific single format and tile coordinate and makes a request upstream for a "metatile" or bundle of tiles which contains the tile originally requested.
+* [Windshaft map tiler](https://github.com/CartoDB/Windshaft) - A Node.js map tile library for PostGIS and torque.js, with CartoCSS styling.
+* [Torque](http://cartodb.github.com/torque/) - Temporal mapping for CARTO,  render big, timeseries or categorical data in the client.
+    * [Torque github](https://github.com/CartoDB/torque)
 
 #### Tile sets
 
@@ -102,6 +105,8 @@
 * [TileCache](http://tilecache.org/) - Web Map Tile Caching with Python-based WMS-C/TMS server.
 * [GeoWebCache](http://geowebcache.org/) - Java web application used to cache map tiles coming from a variety of sources such as OGC Web Map Service (WMS)
 * [MapProxy](https://mapproxy.org/) - An open source proxy for geospatial data. It caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client.
+* [tilegarden](https://azavea.github.io/tilegarden/) - Serverless raster and vector map tile generation using Mapnik and AWS Lambda from Azavea
+    * [tilegarden github](https://github.com/azavea/tilegarden)
 
 ### Tile / WMS / downloaders & scrapers
 * [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) - A Leaflet library that downloads map tiles and uses them offline.
