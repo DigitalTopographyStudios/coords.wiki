@@ -13,17 +13,21 @@
 
 * [Hazards Data Distribution System (HDDS) Explorer](https://hddsexplorer.usgs.gov/) - USGS portal for disaster data
 
+* [World Resources Institute](https://www.wri.org/resources) - WRI produces maps, charts, data sets, infographics, and other visual resources as part of tehir commitment to turn “information into action.”
 * [Resource Watch](https://resourcewatch.org/) - Datasets on the planet's resources for sustainability
 * [Planet Watchers](https://www.planetwatchers.com/) - Analytics for Natural Resources
 * [Climate Watch](https://www.climatewatchdata.org/) -  open data, visualizations and analysis to help policymakers, researchers and other stakeholders gather insights on countries' climate progress.
+* [FAO GeoNetwork](http://www.fao.org/geonetwork) - Interactive maps, satellite imagery and related spatial databases maintained by [FAO](http://www.fao.org) (Food and Agriculture Organization of the United Nations) and its partners.
 
 * [Open Litter Map](https://openlittermap.com) - Plastic Pollution Map
 * [Climate Central - Surging Seas](http://sealevel.climatecentral.org/) - interactive tools and datasets on sea level rise
+* [OpenTopography Datasets](http://opentopo.sdsc.edu/datasets) - OpenTopography facilitates community access to high-resolution, Earth science-oriented, topography data, and related tools and resources.
 
 * [30-Meter SRTM Tile Downloader](http://dwtkns.com/srtm30m/)
 * [SRTM Tile Grabber](http://dwtkns.com/srtm/) 
 
 * [NOAAView](https://www.nnvl.noaa.gov/view/globaldata.html) - NOAA data exploration tool
+* [NOAA Imagery and Data](https://www.nesdis.noaa.gov/content/imagery-and-data) - NOAA satellite imagery and map data tools
 
 * [Open Data Labs](http://labs.webfoundation.org/) - NGO developing  sustainable open data initiatives that lead to social benefit.
 
@@ -32,6 +36,11 @@
 * [Transitland](https://transit.land/) - A COMMUNITY-EDITED DATA SERVICE AGGREGATING TRANSIT NETWORKS ACROSS METROPOLITAN AND RURAL AREAS AROUND THE WORLD.
 
 * [EVAPORATIVE STRESS INDEX](http://catalogue.servirglobal.net/Product?product_id=198) - NASA and Servir Global dataset reveals regions of drought where vegetation is stressed due to lack of water
+
+* [ArcGIS Open Data Hub](https://hub.arcgis.com/pages/open-data) - Open data from ESRI
+* [ArcGIS Living Atlas of the World](https://livingatlas.arcgis.com) - Collection of geographic information from around the globe. Includes maps, apps, and data layers.
+
+* [Center for Interantional Earth Science Information Network](http://www.ciesin.org/sub_guide.html) - Columbia University Earth Institute's data portal
 
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
