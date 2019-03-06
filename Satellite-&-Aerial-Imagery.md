@@ -17,6 +17,8 @@
 
 * [EarthTime](https://earthtime.org) - EarthTime enables users to interact with visualizations of the Earth's transformation over time.
 
+* [USGS LandLook Viewer](https://landlook.usgs.gov/) - A prototype tool that was developed to allow rapid online viewing and access to the USGS Landsat and Sentinel-2 image archives. 
+
 ### Guides and other aggregations
 
 * [Viewer of Viewers](https://docs.google.com/spreadsheets/d/1oFY_TX5QRFyAAu-nxeClnOFB1epSlSDWEHoMalvv0Qs) - Table of satellite imagery viewer platforms and data sources
@@ -34,6 +36,7 @@
 * Data
   * [Landsat Science Page - Data](http://landsat.gsfc.nasa.gov/data/)
   * [Landsat on AWS](https://aws.amazon.com/public-datasets/landsat/)
+  * [LandsatLook](https://landsatlook.usgs.gov/) - Prototype tool that was developed to allow rapid online viewing and access to the USGS Landsat image archives. 
   * [Landsat Analysis Ready Data (ARD)](https://landsat.usgs.gov/ard) - U.S. Landsat Analysis Ready Data (ARD) are consistently processed to the highest scientific standards and level of processing required for direct use in monitoring and assessing landscape change.
 * Articles & Resources
   * [#Landsaturated](https://medium.com/the-view-from-space/landsaturated-6affa80a4f3f) - A Quick Attempt to Catalogue the Burgeoning Underworld of Web-based Landsat Viewers. Article by Joe Morrison of [Azavea](https://www.azavea.com/)
