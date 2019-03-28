@@ -18,7 +18,7 @@
 * [Tile Calculator BETA](https://tools.geofabrik.de/calc/) - Web tiles calculator from [Geofabrik](https://www.geofabrik.de/)
 * [MapShaper](mapshaper.org)
 * [Mapzen Who's on First Spelunker](https://whosonfirst.mapzen.com/spelunker/)
-
+* [Kepler.gl](https://uber.github.io/kepler.gl/#/) - Kepler.gl is a powerful open source geospatial analysis tool made by Uber for large-scale data sets.
 * [DropChop.io](http://dropchop.io/)
 * [Geocontext Profiler](http://www.geocontext.org/publ/2010/04/profiler/en/) - Create topographic profiles
 * [ColorBrewer2](http://colorbrewer2.org/) - color advice for cartography
