@@ -15,6 +15,7 @@
 
 * [GeoTIFF.io](https://geotiff.io/) - Open source geotiff raster-processing in browser
 * [cog-explorer](https://geotiffjs.github.io/cog-explorer) - Visually inspect individual Cloud Optimized GeoTIFFs (COGs) in the browser.
+* [Tile Calculator BETA](https://tools.geofabrik.de/calc/) - Web tiles calculator from [Geofabrik](https://www.geofabrik.de/)
 
 * [Kepler.gl](https://uber.github.io/kepler.gl/#/) - Kepler.gl is a powerful open source geospatial analysis tool made by Uber for large-scale data sets.
     * [Kepler.gl Github](https://github.com/uber/kepler.gl)
