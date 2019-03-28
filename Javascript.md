@@ -1,5 +1,4 @@
-* [Kepler.gl](https://uber.github.io/kepler.gl/#/) - Kepler.gl is a powerful open source geospatial analysis tool made by Uber for large-scale data sets.
-    * [Kepler.gl Github](https://github.com/uber/kepler.gl)
+* [Kepler.gl Github](https://github.com/uber/kepler.gl)
 * [Mapbox Studio](https://www.mapbox.com/mapbox-studio/) - Design custom maps that fit seamlessly in your application.
 
 * [mapbox/tile-reduce](https://github.com/mapbox/tile-reduce) - TileReduce is a geoprocessing library that implements MapReduce to let you run scalable distributed spatial analysis using JavaScript and Mapbox Vector Tiles. 
