@@ -25,6 +25,8 @@
 * [Geoeditor](https://geoeditor.maptiler.com/)
 * [Terria.io / Terria.js](http://terria.io/) - An open-source framework for web-based geospatial catalog explorers
 
+* [Wicket](https://arthur-e.github.io/Wicket/) - A lightweight Javascript library that reads and writes Well-Known Text (WKT) strings.
+
 * [Google Earth Engine](https://earthengine.google.com/)
 
 * [First Draft GIS ](https://firstdraftgis.com/) - First Draft GIS is a completely open source website that automatically generates the first draft of a map for you.
