@@ -5,6 +5,9 @@
 
 * [mapschool](http://mapschool.io/) - A free introduction to geo
 
+* [ESRI Online Mapping Instructional Resources](https://www.esri.com/en-us/industries/education/schools/instructional-resources) -  Free instructional resources for getting started and going farther with online mapping from [ESRI](https://www.esri.com). 
+    * [ESRI GeoInquiries](https://www.esri.com/en-us/industries/education/schools/geoinquiries-collections) - Short, standards-based inquiry activities for teaching map-based content found in commonly used textbooks. Each activity is designed using a common inquiry model and can be presented quickly from a single computer and projector or modified for students’ hands-on engagement. 
+
 ## Tutorials
 
 ### Python 
