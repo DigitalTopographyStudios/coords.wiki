@@ -42,6 +42,8 @@
 
 * [Center for Interantional Earth Science Information Network](http://www.ciesin.org/sub_guide.html) - Columbia University Earth Institute's data portal
 
+* [EarthRef.org](https://earthref.org/) - The website for Earth Science reference data and models.
+
 ## Open Street Map
 * [Open Street Map](https://www.openstreetmap.org) - OpenStreetMap is built by a community of mappers that contribute and maintain data about roads, trails, cafés, railway stations, and much more, all over the world.
 * [OSM Buildings](https://osmbuildings.org) - World wide building data 
