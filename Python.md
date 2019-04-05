@@ -68,3 +68,6 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 
 ### Aggregations
 * [pyaos](http://pyaos.johnny-lin.com/?page_id=115) - Python Atmospheric and Ocean Sciences packages aggregation
+
+### Data Science
+* [Technical Notes On Using Data Science & Artificial Intelligence To Fight For Something That Matters](https://chrisalbon.com/)
