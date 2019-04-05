@@ -66,6 +66,8 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook
 
+* [regionmask](https://regionmask.readthedocs.io) - create masks of geographical regions
+
 ### Aggregations
 * [pyaos](http://pyaos.johnny-lin.com/?page_id=115) - Python Atmospheric and Ocean Sciences packages aggregation
 
