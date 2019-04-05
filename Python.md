@@ -1,10 +1,3 @@
-## Resources
-* [Python GIS Resources](https://pythongisresources.wordpress.com/)
-* [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
-* [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
-* [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [Jacques Tardie](https://github.com/jacquestardie)
-* [Working with Spatio-temporal data in Python](https://annefou.github.io/metos_python/) - Workshop introducing Python for analyzing and visualizing spatial-temporal data
-
 ## Libraries & Tools
 
 * [geopython](http://geopython.github.io/) - geopython is a [GitHub organization](https://github.com/geopython) comprised of Python projects related to geospatial.
@@ -68,8 +61,35 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 
 * [regionmask](https://regionmask.readthedocs.io) - create masks of geographical regions
 
+## Resources
+
 ### Aggregations
 * [pyaos](http://pyaos.johnny-lin.com/?page_id=115) - Python Atmospheric and Ocean Sciences packages aggregation
 
+### Geo
+* [Python GIS Resources](https://pythongisresources.wordpress.com/)
+* [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
+* [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
+* [Working with Spatio-temporal data in Python](https://annefou.github.io/metos_python/) - Workshop introducing Python for analyzing and visualizing spatial-temporal data
+
 ### Data Science
 * [Technical Notes On Using Data Science & Artificial Intelligence To Fight For Something That Matters](https://chrisalbon.com/)
+
+* [Exploratory computing with Python](https://mbakker7.github.io/exploratory_computing_with_python/) - Book by Mark Bakker written for scientists and engineers who want to use Python programming for exploratory computing, scripting, data analysis, and visualization. 
+
+### EO & Remote Sensing
+* [Modern remote sensing image processing with Python](https://gist.github.com/jacquestardie/0d1c0cb413b3b9b06edf) - Gist by [Jacques Tardie](https://github.com/jacquestardie)
+
+* [Caltech Introduction to Programming for the Biological Sciences Bootcamp](https://github.com/justinbois/bootcamp/) - Caltech Introduction to Programming for the Biological Science Bootcamp - series of Jupyter Notebooks
+
+
+### General
+
+* [A Whirlwind Tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf) - Book by Jake VanderPlas - fast-paced introduction to essential components of the Python language for researchers and developers who are already familiar with programming in another language.
+    * [A Whirlwind Tour of Python github repo](https://github.com/jakevdp/WhirlwindTourOfPython)
+
+* [Think Python](https://greenteapress.com/wp/think-python-2e/) - Introductory e-book to Python programming for beginners. 
+
+* [Introduction to Python DataCamp Course](https://www.datacamp.com/courses/intro-to-python-for-data-science) - Free online interactive beginners course in Python
+
+* [Learn Python the Hard Way](https://learnpythonthehardway.org/) - Paid book 
