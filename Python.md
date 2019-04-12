@@ -73,6 +73,8 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 * [Working with Spatio-temporal data in Python](https://annefou.github.io/metos_python/) - Workshop introducing Python for analyzing and visualizing spatial-temporal data
 
 ### Data Science
+* [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) - Book by Jake VanderPlas
+
 * [Technical Notes On Using Data Science & Artificial Intelligence To Fight For Something That Matters](https://chrisalbon.com/)
 
 * [Exploratory computing with Python](https://mbakker7.github.io/exploratory_computing_with_python/) - Book by Mark Bakker written for scientists and engineers who want to use Python programming for exploratory computing, scripting, data analysis, and visualization. 
