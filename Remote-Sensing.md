@@ -41,3 +41,7 @@
 ## Companies / Organizations
 
 * [EarthCube](https://earthcube.org/) - Community of scientists across all geoscience domains, as well as geoinformatics researchers and data scientists. It is a joint effort between the NSF Directorate for Geosciences and the Division of Advanced Cyberinfrastructure.
+
+## Misc
+
+* [icarus](https://icarus.live/weather?filter=1&flux=solar-wind) - Near live space weather information and visualizations
