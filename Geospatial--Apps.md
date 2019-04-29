@@ -24,3 +24,5 @@
 * [Mapcite](http://www.mapcite.com) - Location Data Platform
 
 * [Detour](https://platform.detour.com/) - Map powered audio tours
+
+* [TransforMap](http://transformap.co) - An online platform to visualize the myriad of alternatives to the dominant economic thinking on a single mapping system
