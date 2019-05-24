@@ -68,6 +68,7 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 
 ### Geo
 * [Automating GIS-processes](https://automating-gis-processes.github.io) - Course teaching how to do different GIS-related tasks in Python programming language. Each lesson is a tutorial with specific topic(s) where the aim is to learn how to solve common GIS-related problems and tasks using Python tools. 
+    * [Introduction to Python GIS](https://automating-gis-processes.github.io/CSC18)
 * [Python GIS Resources](https://pythongisresources.wordpress.com/)
 * [Installing Python Geo Libraries](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/) - [Django](https://www.djangoproject.com/) documentation
 * [IBM Watson Data Lab - Awesome Python Geo Packages](https://github.com/ibm-watson-data-lab/awesome-python-geo-packages)
