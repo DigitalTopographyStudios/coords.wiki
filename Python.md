@@ -61,6 +61,9 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 
 * [regionmask](https://regionmask.readthedocs.io) - create masks of geographical regions
 
+* [mapchete](https://mapchete.readthedocs.io) - Processing larger amounts of data requires chunking the input data into smaller tiles and process them one by one.
+    * [mapchete - github](https://github.com/ungarj/mapchete)
+
 ## Resources
 
 ### Aggregations
