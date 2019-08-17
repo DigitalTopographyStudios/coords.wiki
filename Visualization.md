@@ -17,3 +17,4 @@
    * [github.com/NASAWorldWind/](https://github.com/NASAWorldWind/) 
    * [Web WorldWind](https://worldwind.arc.nasa.gov/web/) - Web WorldWind provides a rich set of features for displaying and interacting with geographic information.
 * [openseadragon](https://openseadragon.github.io/) - An open-source, web-based viewer for high-resolution zoomable images, implemented in pure JavaScript, for desktop and mobile.
+* [vis.academy](http://vis.academy) - Tutorials and classes prepared by the Uber visualization team
