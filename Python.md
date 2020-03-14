@@ -50,8 +50,7 @@
 
 * [geojsonio.py](https://github.com/jwass/geojsonio.py) - Open GeoJSON data on geojson.io
 
-* [JupyterLab Renderers - geojson-extension](https://github.com/jupyterlab/jupyter-
-renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for rendering GeoJSON
+* [JupyterLab Renderers - geojson-extension](https://github.com/jupyterlab/jupyter-renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for rendering GeoJSON
 
 * [geonum](https://github.com/jgliss/geonum) - Geographical calculations in three dimensions and includes interfaces for accessing and processing of topographic data.
 
