@@ -70,6 +70,8 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 * [pyaos](http://pyaos.johnny-lin.com/?page_id=115) - Python Atmospheric and Ocean Sciences packages aggregation
 
 ### Geo
+* [Geo-Python](https://geo-python.github.io) - Free online Course teaching the basic concepts of programming using the Python programming language in a format that is easy to learn and understand (no previous programming experience required).
+
 * [Automating GIS-processes](https://automating-gis-processes.github.io) - Course teaching how to do different GIS-related tasks in Python programming language. Each lesson is a tutorial with specific topic(s) where the aim is to learn how to solve common GIS-related problems and tasks using Python tools. 
     * [Introduction to Python GIS](https://automating-gis-processes.github.io/CSC18)
 * [Python GIS Resources](https://pythongisresources.wordpress.com/)
@@ -91,8 +93,6 @@ renderers/tree/master/packages/geojson-extension) - A JupyterLab extension for r
 * [Introduction to Quantitative Geology](https://introqg.github.io/qg/) - Free online Course from the University of Helsinki. This course introduces students to how to study a handful of geoscientific problems using a bit of geology, math, and Python programming. 
 
 ### General
-* [Geo-Python](https://geo-python.github.io) - Free online Course teaching the basic concepts of programming using the Python programming language in a format that is easy to learn and understand (no previous programming experience required).
-
 * [A Whirlwind Tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf) - Book by Jake VanderPlas - fast-paced introduction to essential components of the Python language for researchers and developers who are already familiar with programming in another language.
     * [A Whirlwind Tour of Python github repo](https://github.com/jakevdp/WhirlwindTourOfPython)
 
