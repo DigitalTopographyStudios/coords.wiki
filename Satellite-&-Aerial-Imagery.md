@@ -131,6 +131,8 @@
 	* [Solaris](https://solaris.readthedocs.io/) - An open source machine learning pipeline for geospatial imagery
 		* [Solaris Tutorials](https://github.com/cosmiq/solaris_tutorials)
 
+* [Picterra](https://picterra.ch/) - Geospatial cloud-based-platform specially designed for training deep learning based detectors, quickly and securely.
+
 * [geoML](https://github.com/italo-goncalves/geoML) - Spatial modeling using machine learning concepts.
 
 
