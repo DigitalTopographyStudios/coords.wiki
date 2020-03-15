@@ -126,3 +126,11 @@
         * [skynet-scrub-server](https://github.com/developmentseed/skynet-scrub-server) - Backing store for developmentseed/skynet-scrub
 
 * [Raster Vision](https://rastervision.io/) - Open source Python framework from [Azavea](https://www.azavea.com/) for building computer vision models on satellite, aerial, and other large imagery sets (including oblique drone imagery).
+
+* [CosmiQ Works](https://www.cosmiqworks.org/) - CosmiQ Works has focused on the geospatial analytics market and provided technical insights, targeted research, and reports. Our work supports In-Q-Tel’s mission of accelerating the development and delivery of cutting-edge technologies to U.S. intelligence and defense agencies that keep our nation safe. 
+	* [Solaris](https://solaris.readthedocs.io/) - An open source machine learning pipeline for geospatial imagery
+		* [Solaris Tutorials](https://github.com/cosmiq/solaris_tutorials)
+
+* [geoML](https://github.com/italo-goncalves/geoML) - Spatial modeling using machine learning concepts.
+
+
