@@ -124,3 +124,5 @@
 
   * [skynet-scrub](https://github.com/developmentseed/skynet-scrub) - GUI for editing machine learning outputs
         * [skynet-scrub-server](https://github.com/developmentseed/skynet-scrub-server) - Backing store for developmentseed/skynet-scrub
+
+* [Raster Vision](https://rastervision.io/) - Open source Python framework from [Azavea](https://www.azavea.com/) for building computer vision models on satellite, aerial, and other large imagery sets (including oblique drone imagery).
