@@ -21,6 +21,7 @@
 
 * [OSMnx](https://github.com/gboeing/osmnx) - Python for street networks. Retrieve, construct, analyze, and visualize street networks from OpenStreetMap.
 
+* [earthpy](https://github.com/earthlab/earthpy) - A package built to support working with spatial data using open source python
 
 * [Telluric](http://telluric.readthedocs.io) - Python library to manage vector and raster geospatial data in an interactive and easy way.
 
@@ -32,6 +33,7 @@
 
 * [makesurface](https://github.com/mapbox/make-surface) - Raster --> vector surface creation tools in python from Mapbox
 
+* [firedpy](https://github.com/earthlab/firedpy) - A Python CLI for classifying fire events from the Collection 6 MODIS Burned Area Product.
 
 * [PyTroll](https://pytroll.github.io/) - Modular, free and open source python framework for the processing of earth observation satellite data
    * [Satpy](http://satpy.readthedocs.org/) - python library for reading and manipulating meteorological remote sensing data and writing it to various image and data file formats. SatPy comes with the ability to make various RGB composites directly from satellite instrument channel data or higher level processing output. 
